@@ -82,9 +82,9 @@ El repositorio ya incluye el flujo de trabajo `.github/workflows/deploy-pages.ym
 
 **https://josemanuelluque.github.io/PibardosLabsWebsite/**
 
-Requisitos (ya configurados en el repositorio):
+Requisitos (ya configurados en este repositorio):
 
-1. En **Settings → Pages**, la fuente (*Source*) debe ser **GitHub Actions**.
+1. En **Settings → Pages**, la fuente (*Source*) debe ser **GitHub Actions**. En este repositorio ya está activada; si algún día lo recreas o haces un *fork*, actívala antes de lanzar el workflow (el `GITHUB_TOKEN` del flujo no puede crear la página por su cuenta).
 2. En **Settings → Actions → General**, que los flujos de trabajo tengan permiso para leer y escribir (el workflow ya declara `pages: write` e `id-token: write`).
 
 Si alguna vez falla el despliegue, revisa la pestaña **Actions** del repositorio.
