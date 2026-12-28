@@ -512,8 +512,9 @@ textarea {
 .logo__mark {
   display: block;
   flex: none;
-  width: 36px;
-  height: 36px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
   transition: transform 0.35s var(--ease);
 }
 
@@ -840,17 +841,34 @@ textarea {
   animation: blink 1.1s steps(1) infinite;
 }
 
-/* Sello circular giratorio */
-.stamp {
+/* Sello circular giratorio con el logo del dúo en el centro */
+.stamp-wrap {
   position: absolute;
   top: -4px;
   right: -10px;
   z-index: 3;
   width: clamp(94px, 9.6vw, 124px);
-  height: auto;
+  aspect-ratio: 1;
   filter: drop-shadow(0 12px 20px rgba(0, 0, 0, 0.4));
+}
+
+.stamp {
+  display: block;
+  width: 100%;
+  height: 100%;
   animation: spin 28s linear infinite;
   transform-origin: 50% 50%;
+}
+
+.stamp__logo {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 47%;
+  height: auto;
+  border-radius: 50%;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  transform: translate(-50%, -50%);
 }
 
 .stamp__text {
@@ -1616,40 +1634,8 @@ textarea {
   font-weight: 800;
 }
 
-.team-card__avatar--mystery {
-  display: grid;
-  place-items: center;
-  background-color: var(--coral);
-  background-image: radial-gradient(rgba(11, 12, 16, 0.26) 1.5px, transparent 1.6px);
-  background-size: 12px 12px;
-}
-
-.mystery-mark {
-  color: var(--ink);
-  font-family: var(--font-display);
-  font-size: clamp(3rem, 5vw, 4.4rem);
-  font-weight: 800;
-  line-height: 1;
-  text-shadow: 3px 3px 0 rgba(251, 248, 240, 0.55);
-  transform: rotate(8deg);
-}
-
-.mystery-tag {
-  position: absolute;
-  bottom: 10px;
-  left: 50%;
-  padding: 0.25rem 0.5rem;
-  border-radius: 999px;
-  background: var(--ink);
-  color: var(--lime);
-  font-family: var(--font-mono);
-  font-size: 0.56rem;
-  font-weight: 600;
-  line-height: 1.3;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  white-space: nowrap;
-  transform: translateX(-50%) rotate(-6deg);
+.team-card__avatar--pedro {
+  background: #ffffff;
 }
 
 .team-card__info {
@@ -1714,31 +1700,6 @@ textarea {
   background: var(--ink);
   color: var(--paper);
   transform: translateY(-2px);
-}
-
-.mystery-chips {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.45rem;
-  margin-top: 1.15rem;
-}
-
-.mystery-chips li {
-  padding: 0.42rem 0.75rem;
-  border: 1.5px dashed var(--ink);
-  border-radius: 999px;
-  background: rgba(200, 242, 90, 0.35);
-  color: var(--ink-text);
-  font-family: var(--font-mono);
-  font-size: 0.66rem;
-  font-weight: 600;
-  line-height: 1.3;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-}
-
-.mystery-chips li:last-child {
-  background: rgba(255, 107, 69, 0.35);
 }
 
 /* ---------- 12. Contacto ---------- */
@@ -2391,8 +2352,8 @@ textarea {
   }
 
   .logo__mark {
-    width: 32px;
-    height: 32px;
+    width: 35px;
+    height: 35px;
   }
 
   .logo__text {
@@ -2407,7 +2368,7 @@ textarea {
     padding-right: 5.25rem;
   }
 
-  .stamp {
+  .stamp-wrap {
     top: -10px;
     right: 6px;
     width: 92px;

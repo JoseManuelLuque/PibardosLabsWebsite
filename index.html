@@ -27,7 +27,7 @@
   <meta name="twitter:image" content="https://josemanuelluque.github.io/PibardosLabsWebsite/assets/img/og-image.png">
 
   <!-- Iconos -->
-  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/img/favicon.png">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 
   <!-- Tipografías autoalojadas -->
@@ -46,21 +46,7 @@
   <header class="site-header" id="inicio">
     <div class="container header__inner">
       <a class="logo" href="#inicio" aria-label="Pibardos Labs — volver arriba">
-        <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
-          <defs>
-            <clipPath id="logoClip">
-              <path d="M17.5 6.5v9.8L7.6 31.2A3.2 3.2 0 0 0 10.4 36h19.2a3.2 3.2 0 0 0 2.8-4.8L22.5 16.3V6.5Z"/>
-            </clipPath>
-          </defs>
-          <path d="M15.5 6.5h9M17.5 6.5v9.8L7.6 31.2A3.2 3.2 0 0 0 10.4 36h19.2a3.2 3.2 0 0 0 2.8-4.8L22.5 16.3V6.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-          <g clip-path="url(#logoClip)">
-            <path d="M4 28.6c4-2.4 7.4 1.4 11.4 0s7.2-2.2 10.6-.4 6.4 1.2 10 0V38H4Z" fill="#c8f25a"/>
-            <circle cx="16.4" cy="31.4" r="1.45" fill="#0b0c10"/>
-            <circle cx="23.2" cy="31.4" r="1.45" fill="#0b0c10"/>
-            <circle cx="20.2" cy="23.6" r="1.2" fill="#c8f25a"/>
-            <circle cx="24.4" cy="20.8" r=".85" fill="#c8f25a"/>
-          </g>
-        </svg>
+        <img class="logo__mark" src="assets/img/logo.png" alt="" width="40" height="40">
         <span class="logo__text">pibardos<span class="logo__labs">labs</span></span>
       </a>
 
@@ -134,21 +120,19 @@
             </div>
           </div>
 
-          <svg class="stamp" viewBox="0 0 140 140" aria-hidden="true" focusable="false">
-            <defs>
-              <path id="stampCircle" d="M 70,70 m -48,0 a 48,48 0 1,1 96,0 a 48,48 0 1,1 -96,0"/>
-            </defs>
-            <circle cx="70" cy="70" r="66" fill="#ff6b45" stroke="#0b0c10" stroke-width="2.5"/>
-            <circle cx="70" cy="70" r="61" fill="none" stroke="#0b0c10" stroke-width="1" stroke-dasharray="2 4" opacity=".55"/>
-            <g transform="rotate(-90 70 70)">
-              <text class="stamp__text"><textPath href="#stampCircle" startOffset="0">• PIBARDOS LABS • EMPRESA NO EMPRESA </textPath></text>
-            </g>
-            <g stroke="#0b0c10" stroke-width="5" stroke-linecap="round">
-              <line x1="70" y1="50" x2="70" y2="90"/>
-              <line x1="52.7" y1="60" x2="87.3" y2="80"/>
-              <line x1="87.3" y1="60" x2="52.7" y2="80"/>
-            </g>
-          </svg>
+          <div class="stamp-wrap" aria-hidden="true">
+            <svg class="stamp" viewBox="0 0 140 140" focusable="false">
+              <defs>
+                <path id="stampCircle" d="M 70,70 m -48,0 a 48,48 0 1,1 96,0 a 48,48 0 1,1 -96,0"/>
+              </defs>
+              <circle cx="70" cy="70" r="66" fill="#ff6b45" stroke="#0b0c10" stroke-width="2.5"/>
+              <circle cx="70" cy="70" r="61" fill="none" stroke="#0b0c10" stroke-width="1" stroke-dasharray="2 4" opacity=".55"/>
+              <g transform="rotate(-90 70 70)">
+                <text class="stamp__text"><textPath href="#stampCircle" startOffset="0">• PIBARDOS LABS • EMPRESA NO EMPRESA </textPath></text>
+              </g>
+            </svg>
+            <img class="stamp__logo" src="assets/img/logo.png" alt="" width="60" height="60">
+          </div>
 
           <div class="hero__sticker" aria-hidden="true">
             <span>100 % sin burocracia</span>
@@ -538,7 +522,7 @@
                   <svg class="icon icon--fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg>
                   LinkedIn
                 </a>
-                <a class="chip-link" href="mailto:josemanuelluquegonzalez@gmail.com">
+                <a class="chip-link" href="mailto:pibardoslabs@gmail.com">
                   <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7.5 8 6 8-6"/></svg>
                   Email
                 </a>
@@ -546,20 +530,20 @@
             </div>
           </article>
 
-          <article class="team-card team-card--mystery" data-reveal style="--reveal-delay: 100ms">
-            <div class="team-card__avatar team-card__avatar--mystery">
-              <span class="mystery-mark" aria-hidden="true">?</span>
-              <span class="mystery-tag" aria-hidden="true">top secret</span>
+          <article class="team-card" data-reveal style="--reveal-delay: 100ms">
+            <div class="team-card__avatar team-card__avatar--pedro">
+              <img src="assets/img/pedro.png" alt="Retrato ilustrado de Pedro José Gracia Romera" width="128" height="128" loading="lazy">
             </div>
             <div class="team-card__info">
               <p class="team-card__role">Pibardo #2 · Cofundador y cómplice oficial</p>
-              <h3>El otro pibardo</h3>
-              <p>La otra mitad de esta no-empresa. Su identidad permanece clasificada hasta que nos pase una foto y un LinkedIn, pero se lleva el mérito de todas las ideas buenas. Y de algunas malas también.</p>
-              <ul class="mystery-chips" aria-label="Ficha del pibardo número 2">
-                <li>Foto: pendiente</li>
-                <li>LinkedIn: pendiente</li>
-                <li>Mérito: todo</li>
-              </ul>
+              <h3>Pedro José Gracia Romera</h3>
+              <p>La otra mitad de esta no-empresa. Cofundador y cómplice oficial; se lleva el mérito de la mitad de las ideas buenas y de alguna que otra mala.</p>
+              <div class="team-card__links">
+                <a class="chip-link" href="mailto:pibardoslabs@gmail.com">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7.5 8 6 8-6"/></svg>
+                  Email
+                </a>
+              </div>
             </div>
           </article>
         </div>
@@ -578,8 +562,8 @@
             <li class="contact-list__item">
               <span class="contact-list__label">Email</span>
               <div class="contact-list__value">
-                <a class="contact-list__link" href="mailto:josemanuelluquegonzalez@gmail.com">josemanuelluquegonzalez@gmail.com</a>
-                <button class="copy-btn" type="button" data-copy="josemanuelluquegonzalez@gmail.com" aria-label="Copiar dirección de correo">
+                <a class="contact-list__link" href="mailto:pibardoslabs@gmail.com">pibardoslabs@gmail.com</a>
+                <button class="copy-btn" type="button" data-copy="pibardoslabs@gmail.com" aria-label="Copiar dirección de correo">
                   <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="8.5" y="8.5" width="11" height="11" rx="2"/><path d="M15.5 8.5v-2a2 2 0 0 0-2-2h-7a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h2"/></svg>
                   <span class="copy-btn__label">Copiar</span>
                 </button>
@@ -607,7 +591,7 @@
             <p class="form-card__kicker">Formulario nº 001</p>
             <h3>Solicitud de experimento</h3>
           </div>
-          <form id="contact-form" data-email="josemanuelluquegonzalez@gmail.com" novalidate>
+          <form id="contact-form" data-email="pibardoslabs@gmail.com" novalidate>
             <div class="form-row">
               <div class="field">
                 <label for="nombre">¿Cómo te llamas?</label>
@@ -653,21 +637,7 @@
       <div class="footer__top">
         <div class="footer__brand">
           <a class="logo" href="#inicio" aria-label="Pibardos Labs — volver arriba">
-            <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
-              <defs>
-                <clipPath id="footerLogoClip">
-                  <path d="M17.5 6.5v9.8L7.6 31.2A3.2 3.2 0 0 0 10.4 36h19.2a3.2 3.2 0 0 0 2.8-4.8L22.5 16.3V6.5Z"/>
-                </clipPath>
-              </defs>
-              <path d="M15.5 6.5h9M17.5 6.5v9.8L7.6 31.2A3.2 3.2 0 0 0 10.4 36h19.2a3.2 3.2 0 0 0 2.8-4.8L22.5 16.3V6.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-              <g clip-path="url(#footerLogoClip)">
-                <path d="M4 28.6c4-2.4 7.4 1.4 11.4 0s7.2-2.2 10.6-.4 6.4 1.2 10 0V38H4Z" fill="#c8f25a"/>
-                <circle cx="16.4" cy="31.4" r="1.45" fill="#0b0c10"/>
-                <circle cx="23.2" cy="31.4" r="1.45" fill="#0b0c10"/>
-                <circle cx="20.2" cy="23.6" r="1.2" fill="#c8f25a"/>
-                <circle cx="24.4" cy="20.8" r=".85" fill="#c8f25a"/>
-              </g>
-            </svg>
+            <img class="logo__mark" src="assets/img/logo.png" alt="" width="40" height="40" loading="lazy">
             <span class="logo__text">pibardos<span class="logo__labs">labs</span></span>
           </a>
           <p>La empresa no empresa que hace cosas de empresa. Bueno, cosas. De las que funcionan.</p>
@@ -690,7 +660,7 @@
             <ul>
               <li><a href="https://github.com/JoseManuelLuque" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
               <li><a href="https://www.linkedin.com/in/jos%C3%A9-manuel-luque-gonz%C3%A1lez-633ab4252/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></li>
-              <li><a href="mailto:josemanuelluquegonzalez@gmail.com">Email ↗</a></li>
+              <li><a href="mailto:pibardoslabs@gmail.com">Email ↗</a></li>
               <li><a href="https://github.com/JoseManuelLuque/PibardosLabsWebsite" target="_blank" rel="noopener noreferrer">Código de esta web ↗</a></li>
             </ul>
           </div>

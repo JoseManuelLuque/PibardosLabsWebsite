@@ -244,7 +244,7 @@
       'font-family: system-ui, sans-serif; font-size: 18px; font-weight: 800; color: #c8f25a;'
     );
     console.log(
-      '%cNo somos una empresa, pero nos gusta el código. Si tienes una idea rara, escríbenos: josemanuelluquegonzalez@gmail.com',
+      '%cNo somos una empresa, pero nos gusta el código. Si tienes una idea rara, escríbenos: pibardoslabs@gmail.com',
       'font-family: system-ui, sans-serif; font-size: 12px; color: #f3efe4;'
     );
   } catch (err) {
