@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>404 — Esta página no está en el laboratorio | Pibardos Labs</title>
+  <meta name="description" content="Página no encontrada en Pibardos Labs. Puede que nunca existiera o que la hayamos roto sin darnos cuenta.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0b0c10">
+  <link rel="icon" type="image/svg+xml" href="/PibardosLabsWebsite/assets/img/favicon.svg">
+  <link rel="stylesheet" href="/PibardosLabsWebsite/assets/css/fonts.css">
+  <style>
+    :root {
+      --ink: #0b0c10;
+      --cream: #f3efe4;
+      --muted: #a9aeb8;
+      --lime: #c8f25a;
+      --coral: #ff6b45;
+      --font-display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+      --font-body: "DM Sans", "Segoe UI", system-ui, sans-serif;
+      --font-mono: "JetBrains Mono", ui-monospace, Consolas, monospace;
+      --font-hand: "Caveat", "Segoe Print", "Comic Sans MS", cursive;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      margin: 0;
+      min-height: 100%;
+    }
+
+    body {
+      display: grid;
+      place-items: center;
+      min-height: 100svh;
+      padding: 2rem 1.25rem;
+      overflow-x: clip;
+      background-color: var(--ink);
+      background-image:
+        radial-gradient(ellipse 55% 55% at 85% 15%, rgba(200, 242, 90, 0.14), transparent 65%),
+        radial-gradient(ellipse 50% 50% at 8% 90%, rgba(255, 107, 69, 0.13), transparent 70%),
+        linear-gradient(rgba(243, 239, 228, 0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(243, 239, 228, 0.05) 1px, transparent 1px);
+      background-size: auto, auto, 64px 64px, 64px 64px;
+      color: var(--cream);
+      font-family: var(--font-body);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrap {
+      width: min(100%, 760px);
+      text-align: center;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      margin-bottom: clamp(1.5rem, 4vw, 2.5rem);
+      color: var(--cream);
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      font-weight: 800;
+      letter-spacing: -0.035em;
+      line-height: 1;
+      text-decoration: none;
+    }
+
+    .brand svg {
+      width: 34px;
+      height: 34px;
+    }
+
+    .lime {
+      color: var(--lime);
+    }
+
+    .code {
+      margin: 0;
+      color: transparent;
+      font-family: var(--font-display);
+      font-size: clamp(5.5rem, 19vw, 11rem);
+      font-weight: 800;
+      line-height: 0.78;
+      letter-spacing: -0.06em;
+      -webkit-text-stroke: 2px var(--lime);
+    }
+
+    h1 {
+      margin: clamp(1.5rem, 4vw, 2.25rem) 0 0;
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 4.8vw, 3.3rem);
+      font-weight: 800;
+      line-height: 0.98;
+      letter-spacing: -0.04em;
+      text-wrap: balance;
+    }
+
+    .text {
+      max-width: 50ch;
+      margin: 1.35rem auto 0;
+      color: var(--muted);
+      font-size: 1.05rem;
+      line-height: 1.68;
+      text-wrap: pretty;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.85rem;
+      margin-top: 2rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem 1.5rem;
+      border: 1.5px solid transparent;
+      border-radius: 999px;
+      font-size: 0.98rem;
+      font-weight: 700;
+      line-height: 1;
+      text-decoration: none;
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.28s ease, border-color 0.28s ease, color 0.28s ease, box-shadow 0.28s ease;
+    }
+
+    .btn--primary {
+      background: var(--lime);
+      border-color: var(--lime);
+      color: var(--ink);
+    }
+
+    .btn--primary:hover {
+      background: #d7ff70;
+      transform: translateY(-2px);
+      box-shadow: 0 14px 32px rgba(200, 242, 90, 0.22);
+    }
+
+    .btn--ghost {
+      border-color: rgba(243, 239, 228, 0.28);
+      color: var(--cream);
+    }
+
+    .btn--ghost:hover {
+      border-color: var(--lime);
+      color: var(--lime);
+      transform: translateY(-2px);
+    }
+
+    .note {
+      margin-top: 2rem;
+      color: var(--lime);
+      font-family: var(--font-hand);
+      font-size: 1.45rem;
+      font-weight: 700;
+      line-height: 1.2;
+      transform: rotate(-2deg);
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--lime);
+      outline-offset: 3px;
+      border-radius: 8px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .btn {
+        transition: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <a class="brand" href="/PibardosLabsWebsite/" aria-label="Pibardos Labs — volver al inicio">
+      <svg viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+        <defs>
+          <clipPath id="flaskClip404">
+            <path d="M17.5 6.5v9.8L7.6 31.2A3.2 3.2 0 0 0 10.4 36h19.2a3.2 3.2 0 0 0 2.8-4.8L22.5 16.3V6.5Z"/>
+          </clipPath>
+        </defs>
+        <path d="M15.5 6.5h9M17.5 6.5v9.8L7.6 31.2A3.2 3.2 0 0 0 10.4 36h19.2a3.2 3.2 0 0 0 2.8-4.8L22.5 16.3V6.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <g clip-path="url(#flaskClip404)">
+          <path d="M4 28.6c4-2.4 7.4 1.4 11.4 0s7.2-2.2 10.6-.4 6.4 1.2 10 0V38H4Z" fill="#c8f25a"/>
+          <circle cx="16.4" cy="31.4" r="1.45" fill="#0b0c10"/>
+          <circle cx="23.2" cy="31.4" r="1.45" fill="#0b0c10"/>
+          <circle cx="20.2" cy="23.6" r="1.2" fill="#c8f25a"/>
+          <circle cx="24.4" cy="20.8" r=".85" fill="#c8f25a"/>
+        </g>
+      </svg>
+      <span>pibardos<span class="lime">labs</span></span>
+    </a>
+
+    <p class="code" aria-hidden="true">404</p>
+    <h1>Esta página no está<br>en el <span class="lime">laboratorio</span>.</h1>
+    <p class="text">O nunca existió, o la rompimos y todavía no nos hemos dado cuenta. Lo segundo es bastante probable. Tranqui: el resto de la web sigue en pie.</p>
+
+    <div class="actions">
+      <a class="btn btn--primary" href="/PibardosLabsWebsite/">Volver al laboratorio</a>
+      <a class="btn btn--ghost" href="https://github.com/JoseManuelLuque/PibardosLabsWebsite" target="_blank" rel="noopener noreferrer">Ver el código</a>
+    </div>
+
+    <p class="note" aria-hidden="true">error 404 · experimento fallido nº 404</p>
+  </main>
+</body>
+</html>

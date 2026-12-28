@@ -1,0 +1,11 @@
+# Dependencias y artefactos (por si algún día añades un build)
+node_modules/
+dist/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
