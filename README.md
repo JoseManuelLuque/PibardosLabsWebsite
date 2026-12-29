@@ -13,7 +13,7 @@ Web oficial de **Pibardos Labs**: dos amigos a los que les gusta hacer cosas y p
 - **Manifiesto** con los tres principios no negociables y la lista de «lo que sí / lo que no».
 - **Qué hacemos** en una cuadrícula tipo *bento*: webs, apps, IA y «¿tu idea aquí?».
 - **Proyectos** con portada ilustrada y enlaces a GitHub: **Tripply** y **CircleRush**.
-- **Equipo**: José Manuel Luque ([GitHub](https://github.com/JoseManuelLuque)) y Pedro José Gracia Romera ([GitHub](https://github.com/PedroJoseG1)), cada uno con su retrato ilustrado a partir del logo.
+- **Equipo**: Chemi ([GitHub](https://github.com/JoseManuelLuque)) y Pedro José Gracia Romera ([GitHub](https://github.com/PedroJoseG1)), cada uno con su retrato ilustrado a partir del logo.
 - **Contacto** con formulario que prepara un email (mailto) y botón para copiar la dirección.
 - **Extras**: 404 personalizada, favicon e icono para iOS, manifest PWA con los iconos oficiales, imagen Open Graph, `robots.txt`, `sitemap.xml`, contenido visible sin JavaScript y soporte de `prefers-reduced-motion`.
 - **Responsive** de verdad: probado en móvil, tablet y escritorio.
@@ -50,7 +50,7 @@ No hay build ni dependencias: lo que ves en el repositorio es lo que se publica.
    ├─ fonts/                   # Chakra Petch, DM Sans, JetBrains Mono y Caveat (WOFF2)
    ├─ img/
    │  ├─ logo.png              # Símbolo del dúo (baldosa blanca con las dos caras)
-   │  ├─ jose.png              # Retrato ilustrado de José Manuel
+   │  ├─ jose.png              # Retrato ilustrado de Chemi
    │  ├─ pedro.png             # Retrato ilustrado de Pedro José
    │  ├─ favicon.png           # Favicon derivado del símbolo
    │  ├─ apple-touch-icon.png  # Icono para iOS (180 × 180)
@@ -110,7 +110,7 @@ Casi todo el contenido está en `index.html`, comentado por secciones.
 | Imagen al compartir | Sustituye `assets/img/og-image.png` (ideal 1200 × 630) |
 | Textos de la 404 | `404.html` |
 
-> **Caché:** los HTML enlazan CSS, fuentes, JS e imágenes con `?v=20261229` para saltar la caché del navegador. Si cambias alguno de esos archivos, sube esa versión en `index.html`, `marca.html` y `404.html`.
+> **Caché:** los HTML enlazan CSS, fuentes, JS e imágenes con `?v=20261229b` para saltar la caché del navegador. Si cambias alguno de esos archivos, sube esa versión en `index.html`, `marca.html` y `404.html`.
 
 > **Nota:** `404.html` usa rutas absolutas con el prefijo `/PibardosLabsWebsite/` porque GitHub Pages la sirve para cualquier URL inexistente del proyecto. Si algún día cambias el nombre del repositorio o pones un dominio propio, actualiza esas rutas (y las URLs canónicas/Open Graph de `index.html`, `robots.txt` y `sitemap.xml`).
 
@@ -130,9 +130,9 @@ Si alguna vez falla el despliegue, revisa la pestaña **Actions** del repositori
 ## Créditos
 
 - Tipografías: [Chakra Petch](https://fonts.google.com/specimen/Chakra+Petch), [DM Sans](https://fonts.google.com/specimen/DM+Sans), [JetBrains Mono](https://fonts.google.com/specimen/JetBrains+Mono) y [Caveat](https://fonts.google.com/specimen/Caveat), autoalojadas en WOFF2 bajo SIL Open Font License (las licencias están en `assets/fonts/LICENSE-*.txt`).
-- Logo: logotipo oficial de Pibardos Labs con las ilustraciones de los dos pibardos (José Manuel y Pedro José), en `assets/brand/`; símbolo, retratos y favicon derivados del mismo.
+- Logo: logotipo oficial de Pibardos Labs con las ilustraciones de los dos pibardos (Chemi y Pedro José), en `assets/brand/`; símbolo, retratos y favicon derivados del mismo.
 - Ilustraciones, iconos y garabatos: SVG hechos a mano para este proyecto.
-- Hecho con HTML, CSS y demasiado café por **Pibardos Labs** (o sea, por José Manuel Luque y Pedro José Gracia Romera).
+- Hecho con HTML, CSS y demasiado café por **Pibardos Labs** (o sea, por Chemi y Pedro José Gracia Romera).
 
 ---
 
