@@ -1698,7 +1698,133 @@ textarea {
   transform: translateY(-2px);
 }
 
-/* ---------- 12. Contacto ---------- */
+/* ---------- 12. Apoyar (Ko-fi) ---------- */
+.support__card {
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+  align-items: center;
+  gap: clamp(2rem, 5vw, 4rem);
+  padding: clamp(1.6rem, 4vw, 3rem);
+  border: 2px solid var(--ink);
+  border-radius: 26px;
+  background: var(--paper-2);
+  box-shadow: 10px 10px 0 var(--accent);
+  color: var(--ink-text);
+}
+
+.support__card .section__title {
+  font-size: clamp(2rem, 4.2vw, 3.2rem);
+}
+
+.support__card .section__lead {
+  margin-top: 1.1rem;
+  color: var(--muted-ink);
+}
+
+.support__action {
+  display: flex;
+  flex-direction: column;
+  gap: 0.95rem;
+  min-width: 0;
+}
+
+.support-link {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.1rem 1.25rem;
+  border: 2px solid var(--ink);
+  border-radius: 20px;
+  background: var(--accent);
+  box-shadow: 6px 6px 0 var(--ink);
+  color: var(--ink);
+  text-decoration: none;
+  transition: transform 0.25s var(--ease), box-shadow 0.25s var(--ease), background-color 0.25s ease;
+}
+
+.support-link:hover {
+  translate: -2px -2px;
+  background: var(--accent-bright);
+  box-shadow: 9px 9px 0 var(--ink);
+}
+
+.support-link__icon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 64px;
+  height: 64px;
+  border: 2px solid var(--ink);
+  border-radius: 50%;
+  background: var(--ink);
+  color: var(--accent-bright);
+}
+
+.support-link__icon svg {
+  width: 34px;
+  height: 34px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.support-link__text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.12rem;
+  min-width: 0;
+}
+
+.support-link__text small {
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.support-link__text strong {
+  font-family: var(--font-display);
+  font-size: 1.85rem;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.01em;
+}
+
+.support-link__text span {
+  overflow-wrap: anywhere;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  line-height: 1.4;
+  opacity: 0.78;
+}
+
+.support-link__arrow {
+  width: 1.45em;
+  height: 1.45em;
+  margin-left: auto;
+  flex: none;
+  transition: transform 0.3s var(--ease);
+}
+
+.support-link:hover .support-link__arrow {
+  transform: translate(3px, -3px);
+}
+
+.support__note {
+  color: var(--rust);
+  font-family: var(--font-hand);
+  font-size: clamp(1.2rem, 2vw, 1.45rem);
+  font-weight: 700;
+  line-height: 1.15;
+  text-align: center;
+  transform: rotate(-1.5deg);
+}
+
+/* ---------- 13. Contacto ---------- */
 .contacto {
   overflow: clip;
 }
@@ -1972,7 +2098,7 @@ textarea {
   display: none;
 }
 
-/* ---------- 13. Pie ---------- */
+/* ---------- 14. Pie ---------- */
 .site-footer {
   position: relative;
   overflow: hidden;
@@ -2088,7 +2214,7 @@ textarea {
   color: var(--accent);
 }
 
-/* ---------- 14. Animaciones ---------- */
+/* ---------- 15. Animaciones ---------- */
 @keyframes ping {
   0% {
     opacity: 0.85;
@@ -2154,7 +2280,7 @@ textarea {
   }
 }
 
-/* ---------- 15. Responsive ---------- */
+/* ---------- 16. Responsive ---------- */
 @media (max-width: 1080px) {
   .nav__link {
     padding-inline: 0.65rem;
@@ -2281,6 +2407,19 @@ textarea {
 }
 
 @media (max-width: 860px) {
+  .support__card {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .support__action {
+    max-width: 480px;
+  }
+
+  .support__note {
+    text-align: left;
+  }
+
   .footer__top {
     grid-template-columns: 1fr;
   }
@@ -2440,6 +2579,30 @@ textarea {
     width: 96px;
   }
 
+  .support__card {
+    padding: 1.35rem;
+    box-shadow: 7px 7px 0 var(--accent);
+  }
+
+  .support-link {
+    gap: 0.8rem;
+    padding: 1rem;
+  }
+
+  .support-link__icon {
+    width: 54px;
+    height: 54px;
+  }
+
+  .support-link__icon svg {
+    width: 28px;
+    height: 28px;
+  }
+
+  .support-link__text strong {
+    font-size: 1.55rem;
+  }
+
   .form-card {
     box-shadow: 8px 8px 0 var(--accent);
   }
@@ -2471,7 +2634,7 @@ textarea {
   }
 }
 
-/* ---------- 16. Accesibilidad: menos movimiento ---------- */
+/* ---------- 17. Accesibilidad: menos movimiento ---------- */
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
