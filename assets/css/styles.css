@@ -1813,46 +1813,6 @@ textarea {
   transform: rotate(-1.5deg);
 }
 
-/* Botón flotante de Ko-fi, hecho a mano para no depender de iframes externos */
-.kofi-float {
-  position: fixed;
-  left: 16px;
-  bottom: max(16px, env(safe-area-inset-bottom));
-  z-index: 90;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  padding: 0.7rem 1rem 0.7rem 0.8rem;
-  border: 2px solid var(--ink);
-  border-radius: 999px;
-  background: var(--accent);
-  box-shadow: 4px 4px 0 var(--ink);
-  color: var(--ink);
-  font-family: var(--font-body);
-  font-size: 0.92rem;
-  font-weight: 700;
-  line-height: 1;
-  text-decoration: none;
-  transition: transform 0.25s var(--ease), background-color 0.25s ease, box-shadow 0.25s var(--ease);
-}
-
-.kofi-float:hover {
-  background: var(--accent-bright);
-  transform: translateY(-3px);
-  box-shadow: 5px 6px 0 var(--ink);
-}
-
-.kofi-float:focus-visible {
-  outline: 2px solid var(--cream);
-  outline-offset: 3px;
-}
-
-.kofi-float__icon {
-  flex: none;
-  width: 24px;
-  height: 24px;
-}
-
 /* ---------- 13. Contacto ---------- */
 .contacto {
   overflow: clip;
@@ -2621,18 +2581,6 @@ textarea {
   .support-official a.kofi-button {
     width: 100%;
     justify-content: center;
-  }
-
-  .kofi-float {
-    left: 12px;
-    bottom: max(12px, env(safe-area-inset-bottom));
-    padding: 0.62rem 0.9rem 0.62rem 0.72rem;
-    font-size: 0.86rem;
-  }
-
-  .kofi-float__icon {
-    width: 21px;
-    height: 21px;
   }
 
   .form-card {

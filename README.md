@@ -14,7 +14,7 @@ Web oficial de **Pibardos Labs**: dos amigos a los que les gusta hacer cosas y p
 - **Qué hacemos** en una cuadrícula tipo *bento*: webs, apps, IA y «¿tu idea aquí?».
 - **Proyectos** con portada ilustrada y enlaces a GitHub: **Tripply** y **CircleRush**.
 - **Equipo**: Chemi ([GitHub](https://github.com/JoseManuelLuque)) y Pedro José Gracia Romera ([GitHub](https://github.com/PedroJoseG1)), cada uno con su retrato ilustrado a partir del logo.
-- **Apóyanos**: sección `#apoyar` con el botón oficial de [Ko-fi](https://ko-fi.com/pibardoslabs), además de un botón flotante propio de Ko-fi en la esquina (sin iframes externos).
+- **Apóyanos**: sección `#apoyar` con el botón oficial de [Ko-fi](https://ko-fi.com/pibardoslabs), además del panel flotante de Ko-fi en la esquina.
 - **Contacto** con formulario que prepara un email (mailto) y botón para copiar la dirección.
 - **Extras**: 404 personalizada, favicon e icono para iOS, manifest PWA con los iconos oficiales, imagen Open Graph, `robots.txt`, `sitemap.xml`, contenido visible sin JavaScript y soporte de `prefers-reduced-motion`.
 - **Responsive** de verdad: probado en móvil, tablet y escritorio.
@@ -111,14 +111,14 @@ Casi todo el contenido está en `index.html`, comentado por secciones.
 | Componentes, sombras y responsive | `assets/css/styles.css` |
 | Proyectos destacados | Tarjetas `<article class="project">` en `index.html` (actualmente Tripply y CircleRush) |
 | Fichas del equipo (retratos, bios, enlaces) | Tarjetas `<article class="team-card">` del bloque `#equipo` en `index.html`; los retratos son `assets/img/jose.png` y `assets/img/pedro.png` |
-| Ko-fi | `https://ko-fi.com/pibardoslabs` — botón oficial en la sección `#apoyar`, botón flotante propio y enlaces en el footer (`index.html`) |
+| Ko-fi | `https://ko-fi.com/pibardoslabs` — botón oficial y panel flotante de Ko-fi en `index.html` (sección `#apoyar`, footer y scripts al final del body) |
 | Email de contacto | `pibardoslabs@gmail.com` — aparece en `index.html` (enlace, botón de copiar, `data-email` del formulario y pie) y en el mensaje de consola de `assets/js/main.js`. El email personal de Pedro está pendiente de confirmar (hay un comentario en su tarjeta) |
 | Logo oficial y descargas | `assets/brand/` (pack v2: logo principal con nombre, iconos solo caras y avatares Gmail). El símbolo de la web es `assets/img/logo.png`; si lo cambias, regenera también `favicon.png`, `apple-touch-icon.png` y `og-image.png` |
 | Manual de marca y tokens | `marca.html`, `assets/brand/tokens.json` y `assets/css/brand.css` |
 | Imagen al compartir | Sustituye `assets/img/og-image.png` (ideal 1200 × 630) |
 | Textos de la 404 | `404.html` |
 
-> **Caché:** los HTML enlazan CSS, fuentes, JS e imágenes con `?v=20261229f` para saltar la caché del navegador. Si cambias alguno de esos archivos, sube esa versión en `index.html`, `marca.html` y `404.html`.
+> **Caché:** los HTML enlazan CSS, fuentes, JS e imágenes con `?v=20261229g` para saltar la caché del navegador. Si cambias alguno de esos archivos, sube esa versión en `index.html`, `marca.html` y `404.html`.
 
 > **Nota:** `404.html` usa rutas absolutas con el prefijo `/PibardosLabsWebsite/` porque GitHub Pages la sirve para cualquier URL inexistente del proyecto. Si algún día cambias el nombre del repositorio o pones un dominio propio, actualiza esas rutas (y las URLs canónicas/Open Graph de `index.html`, `robots.txt` y `sitemap.xml`).
 
