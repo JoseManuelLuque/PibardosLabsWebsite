@@ -110,6 +110,8 @@ Casi todo el contenido está en `index.html`, comentado por secciones.
 | Imagen al compartir | Sustituye `assets/img/og-image.png` (ideal 1200 × 630) |
 | Textos de la 404 | `404.html` |
 
+> **Caché:** los HTML enlazan CSS, fuentes, JS e imágenes con `?v=20261229` para saltar la caché del navegador. Si cambias alguno de esos archivos, sube esa versión en `index.html`, `marca.html` y `404.html`.
+
 > **Nota:** `404.html` usa rutas absolutas con el prefijo `/PibardosLabsWebsite/` porque GitHub Pages la sirve para cualquier URL inexistente del proyecto. Si algún día cambias el nombre del repositorio o pones un dominio propio, actualiza esas rutas (y las URLs canónicas/Open Graph de `index.html`, `robots.txt` y `sitemap.xml`).
 
 ## Despliegue en GitHub Pages
