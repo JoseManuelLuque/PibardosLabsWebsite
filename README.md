@@ -37,12 +37,18 @@ No hay build ni dependencias: lo que ves en el repositorio es lo que se publica.
 ├─ .github/workflows/
 │  └─ deploy-pages.yml         # Despliegue automático a GitHub Pages
 └─ assets/
-   ├─ brand/                   # Kit de marca oficial
-   │  ├─ pibardos-labs-logo-chakra-petch-1600.png
-   │  ├─ pibardos-labs-logo-nombre-1024.png
+   ├─ brand/                   # Kit de marca oficial (pack v2)
+   │  ├─ pibardos-labs-logo-chakra-petch-1600.png   # Logo principal con nombre (alta resolución)
+   │  ├─ pibardos-labs-logo-nombre-1024.png         # Logo principal con nombre
    │  ├─ pibardos-labs-logo-nombre-512.png
    │  ├─ pibardos-labs-logo-nombre-192.png
-   │  └─ tokens.json           # Colores, fuentes y radios para apps
+   │  ├─ pibardos-labs-icono-1024.png               # Icono solo caras
+   │  ├─ pibardos-labs-icono-512.png
+   │  ├─ pibardos-labs-icono-192.png
+   │  ├─ pibardos-labs-avatar-gmail-1024.png        # Avatar Gmail solo caras
+   │  ├─ pibardos-labs-avatar-gmail-letras-1024.png # Avatar Gmail con letras
+   │  ├─ LEEME.txt
+   │  └─ tokens.json                                # Colores, fuentes y radios para apps
    ├─ css/
    │  ├─ fonts.css             # @font-face de las tipografías locales
    │  ├─ brand.css             # Identidad: paleta naranja, neutros y tipografías
@@ -84,7 +90,7 @@ La guía completa está en **[`marca.html`](marca.html)**. La fuente de verdad p
 - **Ámbar**: `#ffd166` (tercer tono cálido de la familia)
 - **Neutros**: tinta `#0b0c10`, crema `#f3efe4`, papel `#f2eee3`
 
-El logotipo oficial combina las dos caras en blanco y negro con el wordmark **PIBARDOS LABS.** en mayúsculas, una regla naranja encima y el punto final en naranja. Los archivos definitivos están en `assets/brand/` (1600, 1024, 512 y 192 px).
+El logo principal es la versión con el nombre debajo: las dos caras en blanco y negro, la regla naranja y el wordmark **PIBARDOS LABS.** en mayúsculas con el punto final en naranja. Los archivos definitivos están en `assets/brand/`: logo principal con nombre (1600, 1024, 512 y 192 px), icono de solo caras (1024, 512 y 192 px) para avatares, favicon, manifest y tiendas, y los dos avatares de Gmail (solo caras y con letras).
 
 Tipografías (autoalojadas en `assets/fonts/` y declaradas en `assets/css/fonts.css`, bajo SIL Open Font License):
 
@@ -105,12 +111,12 @@ Casi todo el contenido está en `index.html`, comentado por secciones.
 | Proyectos destacados | Tarjetas `<article class="project">` en `index.html` (actualmente Tripply y CircleRush) |
 | Fichas del equipo (retratos, bios, enlaces) | Tarjetas `<article class="team-card">` del bloque `#equipo` en `index.html`; los retratos son `assets/img/jose.png` y `assets/img/pedro.png` |
 | Email de contacto | `pibardoslabs@gmail.com` — aparece en `index.html` (enlace, botón de copiar, `data-email` del formulario y pie) y en el mensaje de consola de `assets/js/main.js`. El email personal de Pedro está pendiente de confirmar (hay un comentario en su tarjeta) |
-| Logo oficial y descargas | `assets/brand/` (1600, 1024, 512 y 192 px). El símbolo de la web es `assets/img/logo.png`; si lo cambias, regenera también `favicon.png`, `apple-touch-icon.png` y `og-image.png` |
+| Logo oficial y descargas | `assets/brand/` (pack v2: logo principal con nombre, iconos solo caras y avatares Gmail). El símbolo de la web es `assets/img/logo.png`; si lo cambias, regenera también `favicon.png`, `apple-touch-icon.png` y `og-image.png` |
 | Manual de marca y tokens | `marca.html`, `assets/brand/tokens.json` y `assets/css/brand.css` |
 | Imagen al compartir | Sustituye `assets/img/og-image.png` (ideal 1200 × 630) |
 | Textos de la 404 | `404.html` |
 
-> **Caché:** los HTML enlazan CSS, fuentes, JS e imágenes con `?v=20261229b` para saltar la caché del navegador. Si cambias alguno de esos archivos, sube esa versión en `index.html`, `marca.html` y `404.html`.
+> **Caché:** los HTML enlazan CSS, fuentes, JS e imágenes con `?v=20261229c` para saltar la caché del navegador. Si cambias alguno de esos archivos, sube esa versión en `index.html`, `marca.html` y `404.html`.
 
 > **Nota:** `404.html` usa rutas absolutas con el prefijo `/PibardosLabsWebsite/` porque GitHub Pages la sirve para cualquier URL inexistente del proyecto. Si algún día cambias el nombre del repositorio o pones un dominio propio, actualiza esas rutas (y las URLs canónicas/Open Graph de `index.html`, `robots.txt` y `sitemap.xml`).
 

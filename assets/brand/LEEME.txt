@@ -1,0 +1,6 @@
+Pibardos Labs - marca
+Color: naranja quemado #E85D04, con negro y blanco.
+Fuente de empresa: Chakra Petch (titulares y logo).
+- logo-nombre: caras + PIBARDOS LABS en Chakra Petch, para web, banner y documentos.
+- icono: solo las caras, para foto de perfil y tiendas.
+Tamanos: 1024, 512 y 192 px.
