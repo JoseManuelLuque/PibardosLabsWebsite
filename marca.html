@@ -1,0 +1,1192 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marca — Manual de identidad | Pibardos Labs</title>
+  <meta name="description" content="Manual de marca de Pibardos Labs: logotipo oficial, colores, tipografías y tokens para webs y apps.">
+  <meta name="author" content="Pibardos Labs">
+  <meta name="theme-color" content="#e85d04">
+  <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="https://josemanuelluque.github.io/PibardosLabsWebsite/marca.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="Pibardos Labs">
+  <meta property="og:title" content="Marca — Pibardos Labs">
+  <meta property="og:description" content="Logotipo, colores, tipografías y tokens de Pibardos Labs para webs y apps.">
+  <meta property="og:url" content="https://josemanuelluque.github.io/PibardosLabsWebsite/marca.html">
+  <meta property="og:image" content="https://josemanuelluque.github.io/PibardosLabsWebsite/assets/img/og-image.png">
+
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+
+  <link rel="preload" href="assets/fonts/chakra-petch-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/brand.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+
+  <style>
+    .brand-page code {
+      font-family: var(--font-mono);
+      font-size: 0.88em;
+    }
+
+    .brand-page .section__lead code {
+      color: var(--accent-bright);
+    }
+
+    .brand-top {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      border-bottom: 1px solid var(--line-dark);
+      background: rgba(11, 12, 16, 0.88);
+      -webkit-backdrop-filter: blur(16px) saturate(150%);
+      backdrop-filter: blur(16px) saturate(150%);
+    }
+
+    .brand-top__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-block: 0.85rem;
+    }
+
+    .brand-top__actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 0.55rem;
+    }
+
+    .brand-hero {
+      position: relative;
+      overflow: clip;
+      padding-top: clamp(3rem, 7vw, 5.5rem);
+    }
+
+    .brand-hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background:
+        radial-gradient(ellipse 50% 55% at 88% 18%, rgba(232, 93, 4, 0.22), transparent 68%),
+        radial-gradient(ellipse 40% 45% at 5% 95%, rgba(255, 209, 102, 0.1), transparent 70%);
+    }
+
+    .brand-hero__inner {
+      position: relative;
+      display: grid;
+      grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+      align-items: center;
+      gap: clamp(2.5rem, 6vw, 5rem);
+    }
+
+    .brand-hero__actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      margin-top: 2rem;
+    }
+
+    .brand-hero__logo {
+      justify-self: end;
+      width: min(100%, 380px);
+      padding: 14px;
+      border: 2px solid var(--ink);
+      border-radius: 28px;
+      background: #ffffff;
+      box-shadow: 12px 12px 0 var(--accent);
+      rotate: 1.5deg;
+    }
+
+    .brand-hero__logo img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 16px;
+    }
+
+    .brand-quick {
+      position: relative;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1.25rem;
+      margin-top: clamp(2.5rem, 6vw, 4rem);
+      padding-top: 1.6rem;
+      border-top: 1px solid var(--line-dark);
+    }
+
+    .brand-quick li {
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+      min-width: 0;
+    }
+
+    .brand-quick span {
+      color: var(--muted-dark);
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .brand-quick strong {
+      color: var(--accent);
+      font-family: var(--font-display);
+      font-size: clamp(1.15rem, 2.1vw, 1.5rem);
+      font-weight: 700;
+      line-height: 1.1;
+    }
+
+    /* Logo */
+    .brand-grid--logo {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+      gap: 1.25rem;
+      margin-top: clamp(2.5rem, 5vw, 3.5rem);
+    }
+
+    .brand-stack {
+      display: grid;
+      grid-template-rows: 1fr 1fr;
+      gap: 1.25rem;
+    }
+
+    .brand-panel {
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      border: 2px solid var(--ink);
+      border-radius: 22px;
+      background: var(--paper-2);
+      box-shadow: 7px 7px 0 var(--ink);
+      color: var(--ink-text);
+    }
+
+    .brand-panel__stage {
+      display: grid;
+      place-items: center;
+      flex: 1;
+      min-height: 215px;
+      padding: 1.5rem;
+    }
+
+    .brand-panel__stage--light {
+      background: #ffffff;
+    }
+
+    .brand-panel__stage--light img {
+      display: block;
+      width: min(100%, 300px);
+      height: auto;
+    }
+
+    .brand-panel__stage--dark {
+      background: var(--ink);
+      background-image:
+        radial-gradient(ellipse 60% 60% at 80% 20%, rgba(232, 93, 4, 0.16), transparent 70%),
+        linear-gradient(rgba(243, 239, 228, 0.045) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(243, 239, 228, 0.045) 1px, transparent 1px);
+      background-size: auto, 48px 48px, 48px 48px;
+      color: var(--cream);
+    }
+
+    .brand-panel__body {
+      padding: 1.1rem 1.35rem 1.3rem;
+      border-top: 2px solid var(--ink);
+      background: var(--paper-2);
+    }
+
+    .brand-panel__body h3 {
+      font-size: clamp(1.25rem, 1.8vw, 1.5rem);
+      letter-spacing: -0.02em;
+    }
+
+    .brand-panel__body p {
+      margin-top: 0.4rem;
+      color: var(--muted-ink);
+      font-size: 0.91rem;
+      line-height: 1.55;
+    }
+
+    .brand-lockup-preview .logo__mark {
+      width: 68px;
+      height: 68px;
+    }
+
+    .brand-lockup-preview .logo__type {
+      gap: 6px;
+    }
+
+    .brand-lockup-preview .logo__rule {
+      height: 5px;
+    }
+
+    .brand-lockup-preview .logo__text {
+      font-size: 1.7rem;
+    }
+
+    .brand-symbol-preview {
+      display: block;
+      width: 132px;
+      height: auto;
+    }
+
+    .brand-downloads {
+      margin-top: clamp(2.2rem, 4vw, 3rem);
+    }
+
+    .brand-downloads h3 {
+      margin-bottom: 1rem;
+      font-size: 1.35rem;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-downloads__grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 0.9rem;
+    }
+
+    .brand-download {
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+      padding: 1rem 1.05rem;
+      border: 2px solid var(--ink);
+      border-radius: 16px;
+      background: var(--paper-2);
+      box-shadow: 4px 4px 0 var(--ink);
+      color: var(--ink-text);
+      text-decoration: none;
+      transition: transform 0.25s var(--ease), background-color 0.25s ease;
+    }
+
+    .brand-download:hover {
+      translate: 0 -3px;
+      background: #ffffff;
+    }
+
+    .brand-download strong {
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      font-weight: 700;
+      line-height: 1.1;
+    }
+
+    .brand-download span {
+      color: var(--muted-ink);
+      font-size: 0.8rem;
+      line-height: 1.4;
+    }
+
+    .brand-download::after {
+      content: "Descargar PNG ↓";
+      margin-top: 0.45rem;
+      color: var(--rust);
+      font-family: var(--font-mono);
+      font-size: 0.62rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .brand-rules {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.25rem;
+      margin-top: clamp(2rem, 4vw, 2.75rem);
+    }
+
+    .brand-rule {
+      padding: clamp(1.25rem, 2.2vw, 1.75rem);
+      border: 2px solid var(--ink);
+      border-radius: 20px;
+      background: var(--paper-2);
+      box-shadow: 6px 6px 0 var(--ink);
+    }
+
+    .brand-rule h3 {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      font-size: 1.3rem;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-rule h3 span {
+      display: inline-grid;
+      place-items: center;
+      width: 32px;
+      height: 32px;
+      border: 2px solid var(--ink);
+      border-radius: 50%;
+      background: var(--accent);
+      font-family: var(--font-body);
+      font-size: 0.88rem;
+      font-weight: 700;
+      line-height: 1;
+    }
+
+    .brand-rule--dont h3 span {
+      background: var(--amber);
+    }
+
+    .brand-rule ul {
+      display: grid;
+      gap: 0.6rem;
+      margin-top: 1.05rem;
+    }
+
+    .brand-rule li {
+      position: relative;
+      padding-left: 1.15rem;
+      color: #3b3e43;
+      font-size: 0.96rem;
+      line-height: 1.55;
+    }
+
+    .brand-rule li::before {
+      content: "";
+      position: absolute;
+      top: 0.58em;
+      left: 0;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent-deep);
+    }
+
+    .brand-rule--dont li::before {
+      background: var(--rust);
+    }
+
+    /* Colores */
+    .swatches {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 1rem;
+      margin-top: clamp(2.5rem, 5vw, 3.5rem);
+    }
+
+    .swatch {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.18rem;
+      width: 100%;
+      padding: 12px;
+      border: 1px solid var(--line-dark);
+      border-radius: 20px;
+      background: var(--surface);
+      color: var(--cream);
+      font: inherit;
+      text-align: left;
+      cursor: pointer;
+      transition: transform 0.25s var(--ease), border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .swatch:hover {
+      translate: 0 -4px;
+      border-color: var(--accent);
+      box-shadow: 0 16px 34px rgba(0, 0, 0, 0.35);
+    }
+
+    .swatch__chip {
+      display: block;
+      width: 100%;
+      height: 104px;
+      margin-bottom: 0.55rem;
+      border: 1px solid rgba(243, 239, 228, 0.16);
+      border-radius: 13px;
+      background: var(--swatch);
+    }
+
+    .swatch__name {
+      font-family: var(--font-display);
+      font-size: 1.08rem;
+      font-weight: 700;
+      line-height: 1.1;
+    }
+
+    .swatch__role {
+      color: var(--muted-dark);
+      font-size: 0.78rem;
+      line-height: 1.4;
+    }
+
+    .swatch__hex {
+      margin-top: 0.45rem;
+      color: var(--accent-bright);
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+    }
+
+    .swatch.is-copied .swatch__hex {
+      color: var(--amber);
+    }
+
+    .swatch__rgb {
+      color: var(--muted-dark);
+      font-family: var(--font-mono);
+      font-size: 0.64rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .brand-hint {
+      margin-top: 1rem;
+      color: var(--muted-dark);
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    /* Tipografía */
+    .type-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.25rem;
+      margin-top: clamp(2.5rem, 5vw, 3.5rem);
+    }
+
+    .type-card {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+      padding: clamp(1.25rem, 2.4vw, 1.8rem);
+      border: 2px solid var(--ink);
+      border-radius: 22px;
+      background: var(--paper-2);
+      box-shadow: 7px 7px 0 var(--ink);
+      color: var(--ink-text);
+    }
+
+    .type-card__meta {
+      color: var(--rust);
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      font-weight: 600;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+    }
+
+    .type-card__sample {
+      display: flex;
+      flex: 1;
+      align-items: center;
+      min-height: 118px;
+      padding-block: 0.3rem;
+    }
+
+    .type-card--display .type-card__sample {
+      font-family: var(--font-display);
+      font-size: clamp(2.2rem, 4.4vw, 3.4rem);
+      font-weight: 700;
+      line-height: 0.95;
+      letter-spacing: 0.02em;
+    }
+
+    .type-card--body .type-card__sample {
+      font-family: var(--font-body);
+      font-size: 1.08rem;
+      line-height: 1.65;
+    }
+
+    .type-card--mono {
+      border-color: var(--ink);
+      background: var(--ink);
+      color: var(--cream);
+    }
+
+    .type-card--mono .type-card__meta {
+      color: var(--accent-bright);
+    }
+
+    .type-card--mono .type-card__sample {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 0.92rem;
+      line-height: 1.85;
+    }
+
+    .type-card--mono .type-card__sample .p {
+      color: var(--accent-bright);
+      font-weight: 600;
+    }
+
+    .type-card--hand {
+      background: var(--amber);
+    }
+
+    .type-card--hand .type-card__meta {
+      color: var(--ink-text);
+    }
+
+    .type-card--hand .type-card__sample {
+      font-family: var(--font-hand);
+      font-size: clamp(2rem, 4vw, 2.9rem);
+      font-weight: 700;
+      line-height: 1.1;
+    }
+
+    .type-card__info {
+      color: #45484d;
+      font-size: 0.9rem;
+      line-height: 1.55;
+    }
+
+    .type-card--mono .type-card__info {
+      color: var(--muted-dark);
+    }
+
+    .type-card__fallback {
+      padding-top: 0.7rem;
+      border-top: 1px dashed rgba(16, 17, 20, 0.25);
+      color: #5b5e63;
+      font-family: var(--font-mono);
+      font-size: 0.64rem;
+      line-height: 1.5;
+      overflow-wrap: anywhere;
+    }
+
+    .type-card--mono .type-card__fallback {
+      border-top-color: rgba(243, 239, 228, 0.16);
+      color: var(--muted-dark);
+    }
+
+    /* Recursos de interfaz */
+    .brand-kit {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+      gap: 1.5rem;
+      align-items: start;
+      margin-top: clamp(2.5rem, 5vw, 3.5rem);
+    }
+
+    .brand-ui {
+      padding: clamp(1.25rem, 2.4vw, 1.75rem);
+      border: 1px solid var(--line-dark);
+      border-radius: 24px;
+      background: var(--surface);
+    }
+
+    .brand-ui__row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .brand-ui__card {
+      margin-top: 1.5rem;
+      padding: 1.35rem;
+      border: 1px solid var(--line-dark);
+      border-radius: 20px;
+      background: var(--surface-2);
+    }
+
+    .brand-ui__card .bento__ico {
+      width: 46px;
+      height: 46px;
+      margin-bottom: 1rem;
+    }
+
+    .brand-ui__card h3 {
+      font-size: 1.45rem;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-ui__card p {
+      margin-top: 0.55rem;
+      color: var(--muted-dark);
+      font-size: 0.93rem;
+      line-height: 1.6;
+    }
+
+    .brand-radius-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 1.2rem;
+    }
+
+    .brand-radius {
+      display: grid;
+      place-items: center;
+      width: 72px;
+      height: 54px;
+      border: 1.5px solid var(--accent);
+      background: rgba(232, 93, 4, 0.08);
+      color: var(--accent-bright);
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+    }
+
+    .brand-code {
+      overflow: hidden;
+      border: 1px solid var(--line-dark);
+      border-radius: 20px;
+      background: #08090c;
+    }
+
+    .brand-code__head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      padding: 0.8rem 1rem;
+      border-bottom: 1px solid var(--line-dark);
+      color: var(--muted-dark);
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+    }
+
+    .brand-code__head a {
+      color: var(--accent-bright);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .brand-code__head a:hover {
+      text-decoration: underline;
+    }
+
+    .brand-code pre {
+      margin: 0;
+      padding: 1.15rem 1.2rem;
+      overflow-x: auto;
+      color: #c6cad2;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      line-height: 1.7;
+    }
+
+    .brand-code pre .k {
+      color: var(--accent-bright);
+    }
+
+    .brand-code pre .s {
+      color: var(--amber);
+    }
+
+    .brand-code__note {
+      margin: 0;
+      padding: 0 1.2rem 1.15rem;
+      color: var(--muted-dark);
+      font-size: 0.84rem;
+      line-height: 1.55;
+    }
+
+    .brand-code__note a {
+      color: var(--cream);
+      text-decoration-color: rgba(243, 239, 228, 0.35);
+      text-underline-offset: 3px;
+    }
+
+    .brand-notes {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+      margin-top: 1.5rem;
+    }
+
+    .brand-note {
+      padding: 1.15rem 1.2rem;
+      border: 1px solid var(--line-dark);
+      border-radius: 18px;
+      background: rgba(243, 239, 228, 0.025);
+    }
+
+    .brand-note h3 {
+      font-size: 1.1rem;
+      letter-spacing: -0.01em;
+    }
+
+    .brand-note p {
+      margin-top: 0.45rem;
+      color: var(--muted-dark);
+      font-size: 0.86rem;
+      line-height: 1.55;
+    }
+
+    .brand-footer {
+      border-top: 1px solid var(--line-dark);
+      padding: 2rem 0;
+      color: var(--muted-dark);
+      font-size: 0.82rem;
+    }
+
+    .brand-footer__inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.6rem 2rem;
+    }
+
+    .brand-footer a {
+      color: var(--cream);
+      text-decoration-color: rgba(243, 239, 228, 0.35);
+      text-underline-offset: 3px;
+    }
+
+    .brand-footer a:hover {
+      color: var(--accent-bright);
+    }
+
+    @media (max-width: 960px) {
+      .brand-hero__inner,
+      .brand-grid--logo,
+      .brand-kit {
+        grid-template-columns: 1fr;
+      }
+
+      .brand-hero__logo {
+        justify-self: center;
+        max-width: 340px;
+      }
+
+      .brand-downloads__grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .brand-stack {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: none;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .brand-quick {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .brand-rules,
+      .type-grid,
+      .brand-notes {
+        grid-template-columns: 1fr;
+      }
+
+      .brand-top__actions .btn:first-child {
+        display: none;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .brand-stack,
+      .brand-downloads__grid {
+        grid-template-columns: 1fr;
+      }
+
+      .swatches {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .swatch__chip {
+        height: 76px;
+      }
+
+      .swatch__name {
+        font-size: 0.98rem;
+      }
+
+      .brand-top__inner {
+        align-items: flex-start;
+      }
+
+      .brand-hero__logo {
+        max-width: 270px;
+      }
+
+      .brand-lockup-preview .logo__mark {
+        width: 52px;
+        height: 52px;
+      }
+
+      .brand-lockup-preview .logo__text {
+        font-size: 1.25rem;
+      }
+    }
+  </style>
+</head>
+<body class="brand-page">
+  <header class="brand-top">
+    <div class="container brand-top__inner">
+      <a class="logo" href="index.html" aria-label="Pibardos Labs — volver a la web">
+        <img class="logo__mark" src="assets/img/logo.png" alt="" width="40" height="40">
+        <span class="logo__type">
+          <span class="logo__rule" aria-hidden="true"></span>
+          <span class="logo__text">PIBARDOS <span class="logo__labs">LABS<span class="logo__dot">.</span></span></span>
+        </span>
+      </a>
+      <div class="brand-top__actions">
+        <a class="btn btn--ghost btn--sm" href="assets/brand/tokens.json" download>tokens.json</a>
+        <a class="btn btn--primary btn--sm" href="index.html">Volver a la web</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section brand-hero" aria-labelledby="marca-title">
+      <div class="container brand-hero__inner">
+        <div>
+          <p class="eyebrow">Marca — Manual de identidad</p>
+          <h1 class="section__title" id="marca-title">Pibardos Labs.<br><span class="text-orange">Dos amigos, un laboratorio.</span></h1>
+          <p class="section__lead">Todo lo necesario para usar nuestra marca en webs, apps, tiendas y cualquier experimento que se nos ocurra. El naranja manda, las caras son nuestras y el resto es fácil.</p>
+          <div class="brand-hero__actions">
+            <a class="btn btn--primary" href="#logo">Ver el logo</a>
+            <a class="btn btn--ghost" href="assets/css/brand.css" download>Descargar brand.css</a>
+          </div>
+        </div>
+        <div class="brand-hero__logo">
+          <img src="assets/brand/pibardos-labs-logo-nombre-512.png" alt="Logo oficial de Pibardos Labs" width="512" height="512">
+        </div>
+      </div>
+      <div class="container">
+        <ul class="brand-quick" aria-label="Resumen de marca">
+          <li><span>Color</span><strong>#e85d04</strong></li>
+          <li><span>Tipografía</span><strong>Chakra Petch</strong></li>
+          <li><span>Texto</span><strong>DM Sans</strong></li>
+          <li><span>Formato</span><strong>PNG · CSS · JSON</strong></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--paper" id="logo" aria-labelledby="logo-title">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">01 — Logotipo</p>
+          <h2 class="section__title" id="logo-title">Las dos caras.<br><span class="text-rust">PIBARDOS LABS.</span></h2>
+          <p class="section__lead">El logo oficial combina nuestras dos caras, una regla naranja y el wordmark «PIBARDOS LABS.» en Chakra Petch. Para tamaños pequeños usa solo el símbolo; para fondos oscuros, el lockup con baldosa blanca.</p>
+        </div>
+
+        <div class="brand-grid--logo">
+          <article class="brand-panel">
+            <div class="brand-panel__stage brand-panel__stage--light">
+              <img src="assets/brand/pibardos-labs-logo-chakra-petch-1600.png" alt="Logo oficial de Pibardos Labs sobre fondo blanco" width="1600" height="1600" loading="lazy">
+            </div>
+            <div class="brand-panel__body">
+              <h3>Logo principal</h3>
+              <p>Uso general en fondos blancos o claros. Siempre con margen libre alrededor.</p>
+            </div>
+          </article>
+
+          <div class="brand-stack">
+            <article class="brand-panel">
+              <div class="brand-panel__stage brand-panel__stage--dark">
+                <span class="logo brand-lockup-preview" role="img" aria-label="Pibardos Labs">
+                  <img class="logo__mark" src="assets/img/logo.png" alt="" width="64" height="64">
+                  <span class="logo__type">
+                    <span class="logo__rule" aria-hidden="true"></span>
+                    <span class="logo__text">PIBARDOS <span class="logo__labs">LABS<span class="logo__dot">.</span></span></span>
+                  </span>
+                </span>
+              </div>
+              <div class="brand-panel__body">
+                <h3>Lockup horizontal</h3>
+                <p>Símbolo + regla + wordmark. Es la versión que usamos en la cabecera de la web.</p>
+              </div>
+            </article>
+
+            <article class="brand-panel">
+              <div class="brand-panel__stage brand-panel__stage--dark">
+                <img class="brand-symbol-preview" src="assets/img/logo.png" alt="Símbolo de Pibardos Labs: las dos caras" width="640" height="640" loading="lazy">
+              </div>
+              <div class="brand-panel__body">
+                <h3>Símbolo</h3>
+                <p>Para favicon, iconos de app y espacios muy pequeños (mínimo recomendado: 32 px).</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="brand-downloads">
+          <h3>Descargas del logo</h3>
+          <div class="brand-downloads__grid">
+            <a class="brand-download" href="assets/brand/pibardos-labs-logo-chakra-petch-1600.png" download>
+              <strong>1600 × 1600</strong>
+              <span>Alta resolución · presentaciones y web</span>
+            </a>
+            <a class="brand-download" href="assets/brand/pibardos-labs-logo-nombre-1024.png" download>
+              <strong>1024 × 1024</strong>
+              <span>App Store / Google Play / prensa</span>
+            </a>
+            <a class="brand-download" href="assets/brand/pibardos-labs-logo-nombre-512.png" download>
+              <strong>512 × 512</strong>
+              <span>PWA e iconos de app</span>
+            </a>
+            <a class="brand-download" href="assets/brand/pibardos-labs-logo-nombre-192.png" download>
+              <strong>192 × 192</strong>
+              <span>PWA / Android</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="brand-rules">
+          <article class="brand-rule brand-rule--do">
+            <h3><span aria-hidden="true">✔</span> Sí</h3>
+            <ul>
+              <li>Usa los archivos originales sin recolorear ni deformar.</li>
+              <li>Deja aire alrededor: como mínimo, el ancho de una cara.</li>
+              <li>Sobre fondo oscuro, usa el símbolo con baldosa blanca o el lockup horizontal.</li>
+              <li>En tamaños menores de 120 px, usa solo el símbolo.</li>
+            </ul>
+          </article>
+          <article class="brand-rule brand-rule--dont">
+            <h3><span aria-hidden="true">✘</span> No</h3>
+            <ul>
+              <li>No estires, inclines ni gires el logo.</li>
+              <li>No cambies el naranja por otro color ni añadas sombras raras.</li>
+              <li>No pongas el logo principal blanco sobre fondos con poco contraste.</li>
+              <li>No separes las caras de la regla y el wordmark en el logo principal.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--dark" id="colores" aria-labelledby="colores-title">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">02 — Colores</p>
+          <h2 class="section__title" id="colores-title">Naranja Pibardos<br><span class="text-orange">y sus amigos.</span></h2>
+          <p class="section__lead">El naranja es la firma. La tinta y el papel dan descanso; el ámbar y los naranjas suaves acompañan, nunca compiten con el principal.</p>
+        </div>
+
+        <div class="swatches">
+          <button class="swatch" type="button" data-copy="#e85d04" style="--swatch: #e85d04" title="Copiar #e85d04">
+            <span class="swatch__chip" aria-hidden="true"></span>
+            <span class="swatch__name">Naranja Pibardos</span>
+            <span class="swatch__role">Principal · marca, botones y acentos</span>
+            <span class="swatch__hex">#e85d04</span>
+            <span class="swatch__rgb">RGB 232 · 93 · 4</span>
+          </button>
+          <button class="swatch" type="button" data-copy="#ff7a1a" style="--swatch: #ff7a1a" title="Copiar #ff7a1a">
+            <span class="swatch__chip" aria-hidden="true"></span>
+            <span class="swatch__name">Naranja claro</span>
+            <span class="swatch__role">Hover, brillos y enlaces</span>
+            <span class="swatch__hex">#ff7a1a</span>
+            <span class="swatch__rgb">RGB 255 · 122 · 26</span>
+          </button>
+          <button class="swatch" type="button" data-copy="#ffc38a" style="--swatch: #ffc38a" title="Copiar #ffc38a">
+            <span class="swatch__chip" aria-hidden="true"></span>
+            <span class="swatch__name">Naranja suave</span>
+            <span class="swatch__role">Fondos y detalles</span>
+            <span class="swatch__hex">#ffc38a</span>
+            <span class="swatch__rgb">RGB 255 · 195 · 138</span>
+          </button>
+          <button class="swatch" type="button" data-copy="#b8410a" style="--swatch: #b8410a" title="Copiar #b8410a">
+            <span class="swatch__chip" aria-hidden="true"></span>
+            <span class="swatch__name">Naranja profundo</span>
+            <span class="swatch__role">Texto naranja sobre papel (AA)</span>
+            <span class="swatch__hex">#b8410a</span>
+            <span class="swatch__rgb">RGB 184 · 65 · 10</span>
+          </button>
+          <button class="swatch" type="button" data-copy="#ffd166" style="--swatch: #ffd166" title="Copiar #ffd166">
+            <span class="swatch__chip" aria-hidden="true"></span>
+            <span class="swatch__name">Ámbar</span>
+            <span class="swatch__role">Apoyo cálido y notas</span>
+            <span class="swatch__hex">#ffd166</span>
+            <span class="swatch__rgb">RGB 255 · 209 · 102</span>
+          </button>
+          <button class="swatch" type="button" data-copy="#0b0c10" style="--swatch: #0b0c10" title="Copiar #0b0c10">
+            <span class="swatch__chip" aria-hidden="true"></span>
+            <span class="swatch__name">Tinta</span>
+            <span class="swatch__role">Fondos oscuros y texto</span>
+            <span class="swatch__hex">#0b0c10</span>
+            <span class="swatch__rgb">RGB 11 · 12 · 16</span>
+          </button>
+          <button class="swatch" type="button" data-copy="#f3efe4" style="--swatch: #f3efe4" title="Copiar #f3efe4">
+            <span class="swatch__chip" aria-hidden="true"></span>
+            <span class="swatch__name">Crema</span>
+            <span class="swatch__role">Texto sobre tinta</span>
+            <span class="swatch__hex">#f3efe4</span>
+            <span class="swatch__rgb">RGB 243 · 239 · 228</span>
+          </button>
+          <button class="swatch" type="button" data-copy="#f2eee3" style="--swatch: #f2eee3" title="Copiar #f2eee3">
+            <span class="swatch__chip" aria-hidden="true"></span>
+            <span class="swatch__name">Papel</span>
+            <span class="swatch__role">Secciones claras</span>
+            <span class="swatch__hex">#f2eee3</span>
+            <span class="swatch__rgb">RGB 242 · 238 · 227</span>
+          </button>
+          <button class="swatch" type="button" data-copy="#ffffff" style="--swatch: #ffffff" title="Copiar #ffffff">
+            <span class="swatch__chip" aria-hidden="true"></span>
+            <span class="swatch__name">Blanco</span>
+            <span class="swatch__role">Tarjetas, logo y aire</span>
+            <span class="swatch__hex">#ffffff</span>
+            <span class="swatch__rgb">RGB 255 · 255 · 255</span>
+          </button>
+        </div>
+        <p class="brand-hint">Pulsa cualquier color para copiar su HEX.</p>
+      </div>
+    </section>
+
+    <section class="section section--paper" id="tipografia" aria-labelledby="tipografia-title">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">03 — Tipografía</p>
+          <h2 class="section__title" id="tipografia-title">Chakra Petch manda.<br><span class="text-rust">El resto acompaña.</span></h2>
+          <p class="section__lead">Chakra Petch es la voz de la marca: logotipo, wordmark y titulares. DM Sans hace que leer sea fácil, JetBrains Mono pone el toque de laboratorio y Caveat firma las notas a mano.</p>
+        </div>
+
+        <div class="type-grid">
+          <article class="type-card type-card--display">
+            <p class="type-card__meta">Display y wordmark · 700</p>
+            <div class="type-card__sample">PIBARDOS LABS.</div>
+            <p class="type-card__info">Titulares, logotipo y wordmark. El wordmark va siempre en mayúsculas con tracking de 0.035em. Tamaños grandes y contundentes.</p>
+            <p class="type-card__fallback">font-family: "Chakra Petch", "Segoe UI", system-ui, sans-serif;</p>
+          </article>
+
+          <article class="type-card type-card--body">
+            <p class="type-card__meta">Texto · 400–700</p>
+            <div class="type-card__sample">Dos amigos, un laboratorio y muchas ganas de probar. Textos claros, sin humo y sin letra pequeña.</div>
+            <p class="type-card__info">Párrafos, botones, formularios y navegación. Legible en tamaños pequeños y con un tono cercano.</p>
+            <p class="type-card__fallback">font-family: "DM Sans", "Segoe UI", system-ui, sans-serif;</p>
+          </article>
+
+          <article class="type-card type-card--mono">
+            <p class="type-card__meta">Datos y código · 400–700</p>
+            <div class="type-card__sample"><span class="p">$</span> pibardos --estado<br>✔ dos amigos conectados<br>➜ laboratorio funcionando</div>
+            <p class="type-card__info">Etiquetas, metadatos, terminal, chips y cualquier dato que parezca de laboratorio.</p>
+            <p class="type-card__fallback">font-family: "JetBrains Mono", ui-monospace, Consolas, monospace;</p>
+          </article>
+
+          <article class="type-card type-card--hand">
+            <p class="type-card__meta">Notas manuscritas · 600–700</p>
+            <div class="type-card__sample">sin letra pequeña, prometido</div>
+            <p class="type-card__info">Solo para apuntes sueltos, mensajes cercanos y ese toque de «lo hemos hecho a mano». Sin abusar.</p>
+            <p class="type-card__fallback">font-family: "Caveat", "Segoe Print", cursive;</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--dark" id="recursos" aria-labelledby="recursos-title">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">04 — Recursos para apps</p>
+          <h2 class="section__title" id="recursos-title">Copia, pega<br><span class="text-orange">y a construir.</span></h2>
+          <p class="section__lead">Los mismos tokens que usa esta web están en <code>brand.css</code> y en <code>tokens.json</code> para que cualquier app, web o experimento hable el mismo idioma.</p>
+        </div>
+
+        <div class="brand-kit">
+          <div class="brand-ui">
+            <p class="eyebrow">Muestra de interfaz</p>
+            <div class="brand-ui__row">
+              <a class="btn btn--primary btn--sm" href="#recursos">Hablemos</a>
+              <a class="btn btn--ghost btn--sm" href="#recursos">Ver proyectos</a>
+              <span class="tag">Chakra Petch</span>
+              <span class="tag">#e85d04</span>
+            </div>
+            <div class="brand-ui__card">
+              <div class="bento__ico" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M12 3c.6 4.6 2.4 6.4 7 7-4.6.6-6.4 2.4-7 7-.6-4.6-2.4-6.4-7-7 4.6-.6 6.4-2.4 7-7Z"/><path d="M19 15.5c.25 1.9 1 2.65 2.9 2.9-1.9.25-2.65 1-2.9 2.9-.25-1.9-1-2.65-2.9-2.9 1.9-.25 2.65-1 2.9-2.9Z"/></svg>
+              </div>
+              <h3>Tarjeta de ejemplo</h3>
+              <p>Fondo surface, borde suave, radio de 20 px y acento naranja. Así se ven las tarjetas en las apps de Pibardos Labs.</p>
+            </div>
+            <div class="brand-radius-row" aria-label="Radios de borde">
+              <span class="brand-radius" style="border-radius: 12px">12</span>
+              <span class="brand-radius" style="border-radius: 20px">20</span>
+              <span class="brand-radius" style="border-radius: 26px">26</span>
+              <span class="brand-radius" style="border-radius: 999px">pill</span>
+            </div>
+          </div>
+
+          <div>
+            <div class="brand-code">
+              <div class="brand-code__head">
+                <span>assets/brand/tokens.json</span>
+                <a href="assets/brand/tokens.json" download>Descargar ↓</a>
+              </div>
+              <pre><code>{
+  <span class="k">"orange"</span>: <span class="s">"#e85d04"</span>,
+  <span class="k">"ink"</span>: <span class="s">"#0b0c10"</span>,
+  <span class="k">"cream"</span>: <span class="s">"#f3efe4"</span>,
+  <span class="k">"display"</span>: <span class="s">"Chakra Petch"</span>,
+  <span class="k">"body"</span>: <span class="s">"DM Sans"</span>,
+  <span class="k">"radius"</span>: <span class="s">"20px"</span>
+}</code></pre>
+              <p class="brand-code__note">También en variables CSS listas para usar en <a href="assets/css/brand.css" download><code>brand.css</code></a>. Las fuentes están en <code>assets/fonts/</code> bajo SIL Open Font License.</p>
+            </div>
+
+            <div class="brand-notes">
+              <article class="brand-note">
+                <h3>Movimiento</h3>
+                <p>Transiciones suaves con <code>cubic-bezier(0.22, 1, 0.36, 1)</code>. Nada de rebotes ni prisas.</p>
+              </article>
+              <article class="brand-note">
+                <h3>Espaciado</h3>
+                <p>Contenedor máximo de 1180 px y ritmo generoso. Si duda, más aire.</p>
+              </article>
+              <article class="brand-note">
+                <h3>Tono</h3>
+                <p>Cercano, sin humo y con humor seco. Dos amigos probando cosas, no una consultora.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="brand-footer">
+    <div class="container brand-footer__inner">
+      <p>© <span id="year">2026</span> Pibardos Labs · Manual de marca</p>
+      <p><a href="index.html">Volver a la web</a> · <a href="assets/brand/tokens.json" download>tokens.json</a></p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+      var yearEl = document.getElementById('year');
+      if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+
+      var copyText = function (text, done) {
+        if (navigator.clipboard && window.isSecureContext) {
+          navigator.clipboard.writeText(text).then(
+            function () { done(true); },
+            function () { done(false); }
+          );
+        } else {
+          done(false);
+        }
+      };
+
+      Array.prototype.forEach.call(document.querySelectorAll('.swatch'), function (button) {
+        var label = button.querySelector('.swatch__hex');
+        var original = label ? label.textContent : '';
+        var timer = null;
+
+        button.addEventListener('click', function () {
+          copyText(button.getAttribute('data-copy') || '', function (ok) {
+            if (!label) return;
+            label.textContent = ok ? '¡Copiado!' : original;
+            button.classList.toggle('is-copied', ok);
+            window.clearTimeout(timer);
+            timer = window.setTimeout(function () {
+              label.textContent = original;
+              button.classList.remove('is-copied');
+            }, 1500);
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

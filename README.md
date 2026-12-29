@@ -1,20 +1,21 @@
-# Pibardos Labs — La empresa no empresa
+# Pibardos Labs — Dos amigos, un laboratorio y muchas ganas de probar
 
 **[josemanuelluque.github.io/PibardosLabsWebsite](https://josemanuelluque.github.io/PibardosLabsWebsite/)**
 
-Web oficial de **Pibardos Labs**, el laboratorio creativo de dos amigos que hace cosas de empresa sin ser una empresa: webs, apps, bots, IA y experimentos varios. Sin oficina, sin corbatas y sin letra pequeña.
+Web oficial de **Pibardos Labs**: dos amigos a los que les gusta hacer cosas y probar hasta que salen. Webs, apps, IA y experimentos varios, sin oficina, sin corbatas y sin letra pequeña.
 
 ![Vista previa de Pibardos Labs](assets/img/og-image.png)
 
 ## Qué incluye
 
+- **Identidad propia**: naranja Pibardos, tinta y crema, logotipo oficial «PIBARDOS LABS.» con regla naranja, tipografías autoalojadas (Chakra Petch, DM Sans, JetBrains Mono y Caveat) y **manual de marca** en `marca.html`.
 - **Hero** con terminal animada, sello giratorio con el logo del dúo, pegatina y cifras del laboratorio.
 - **Manifiesto** con los tres principios no negociables y la lista de «lo que sí / lo que no».
-- **Qué hacemos** en una cuadrícula tipo *bento*: webs, apps, bots, IA y «¿tu idea aquí?».
-- **Proyectos** reales con portada ilustrada y enlaces a GitHub (CircleRush, AlphaBot2_App, GameSphere y BillGuard).
-- **Equipo**: José Manuel Luque y Pedro José Gracia Romera, cada uno con su retrato.
+- **Qué hacemos** en una cuadrícula tipo *bento*: webs, apps, IA y «¿tu idea aquí?».
+- **Proyectos** con portada ilustrada y enlaces a GitHub: **Tripply** y **CircleRush**.
+- **Equipo**: José Manuel Luque ([GitHub](https://github.com/JoseManuelLuque)) y Pedro José Gracia Romera ([GitHub](https://github.com/PedroJoseG1)), cada uno con su retrato ilustrado a partir del logo.
 - **Contacto** con formulario que prepara un email (mailto) y botón para copiar la dirección.
-- **Extras**: 404 personalizada, favicon e icono para iOS, imagen Open Graph, `robots.txt`, `sitemap.xml`, contenido visible sin JavaScript y soporte de `prefers-reduced-motion`.
+- **Extras**: 404 personalizada, favicon e icono para iOS, manifest PWA con los iconos oficiales, imagen Open Graph, `robots.txt`, `sitemap.xml`, contenido visible sin JavaScript y soporte de `prefers-reduced-motion`.
 - **Responsive** de verdad: probado en móvil, tablet y escritorio.
 
 ## Stack
@@ -28,20 +29,30 @@ No hay build ni dependencias: lo que ves en el repositorio es lo que se publica.
 ```text
 .
 ├─ index.html                  # Toda la web (una sola página)
+├─ marca.html                  # Manual de marca: logo, colores, tipografías y tokens
 ├─ 404.html                    # Página de error personalizada
+├─ manifest.webmanifest        # Manifest PWA con los iconos oficiales
 ├─ robots.txt / sitemap.xml    # SEO básico
 ├─ .nojekyll                   # Evita que GitHub Pages procese con Jekyll
 ├─ .github/workflows/
 │  └─ deploy-pages.yml         # Despliegue automático a GitHub Pages
 └─ assets/
+   ├─ brand/                   # Kit de marca oficial
+   │  ├─ pibardos-labs-logo-chakra-petch-1600.png
+   │  ├─ pibardos-labs-logo-nombre-1024.png
+   │  ├─ pibardos-labs-logo-nombre-512.png
+   │  ├─ pibardos-labs-logo-nombre-192.png
+   │  └─ tokens.json           # Colores, fuentes y radios para apps
    ├─ css/
    │  ├─ fonts.css             # @font-face de las tipografías locales
-   │  └─ styles.css            # Estilos (tokens, componentes, responsive)
-   ├─ fonts/                   # Bricolage Grotesque, DM Sans, JetBrains Mono y Caveat (WOFF2)
+   │  ├─ brand.css             # Identidad: paleta naranja, neutros y tipografías
+   │  └─ styles.css            # Estilos (componentes, responsive) sobre los tokens de marca
+   ├─ fonts/                   # Chakra Petch, DM Sans, JetBrains Mono y Caveat (WOFF2)
    ├─ img/
-   │  ├─ logo.png              # Logo del dúo (círculo blanco con las dos caras)
-   │  ├─ pedro.png             # Retrato de Pedro José para su ficha de equipo
-   │  ├─ favicon.png           # Favicon derivado del logo
+   │  ├─ logo.png              # Símbolo del dúo (baldosa blanca con las dos caras)
+   │  ├─ jose.png              # Retrato ilustrado de José Manuel
+   │  ├─ pedro.png             # Retrato ilustrado de Pedro José
+   │  ├─ favicon.png           # Favicon derivado del símbolo
    │  ├─ apple-touch-icon.png  # Icono para iOS (180 × 180)
    │  └─ og-image.png          # Imagen al compartir en redes (1200 × 630)
    └─ js/
@@ -62,6 +73,26 @@ npx serve .
 
 Y entra en `http://localhost:8080`.
 
+## Identidad de marca
+
+La guía completa está en **[`marca.html`](marca.html)**. La fuente de verdad para la web es **`assets/css/brand.css`** y para el resto de apps está **`assets/brand/tokens.json`**. Si cambia la marca, se toca ahí y el resto lo hereda.
+
+- **Naranja Pibardos**: `#e85d04` (color principal de marca, el del logotipo)
+- **Naranja claro**: `#ff7a1a` (hover y acentos)
+- **Naranja suave**: `#ffc38a` (fondos y detalles)
+- **Naranja profundo**: `#b8410a` (texto naranja sobre papel, contraste AA)
+- **Ámbar**: `#ffd166` (tercer tono cálido de la familia)
+- **Neutros**: tinta `#0b0c10`, crema `#f3efe4`, papel `#f2eee3`
+
+El logotipo oficial combina las dos caras en blanco y negro con el wordmark **PIBARDOS LABS.** en mayúsculas, una regla naranja encima y el punto final en naranja. Los archivos definitivos están en `assets/brand/` (1600, 1024, 512 y 192 px).
+
+Tipografías (autoalojadas en `assets/fonts/` y declaradas en `assets/css/fonts.css`, bajo SIL Open Font License):
+
+- **Chakra Petch** — logotipo, wordmark y titulares
+- **DM Sans** — textos
+- **JetBrains Mono** — etiquetas, datos y terminal
+- **Caveat** — notas manuscritas
+
 ## Cómo personalizarla
 
 Casi todo el contenido está en `index.html`, comentado por secciones.
@@ -69,11 +100,13 @@ Casi todo el contenido está en `index.html`, comentado por secciones.
 | Qué quieres cambiar | Dónde |
 | --- | --- |
 | Textos, titulares y secciones | `index.html` |
-| Colores, sombras y tipografías | Variables al principio de `assets/css/styles.css` |
-| Proyectos destacados | Tarjetas `<article class="project">` en `index.html` |
-| Ficha de Pedro José (foto, bio, enlaces) | Segunda tarjeta `<article class="team-card">` del bloque `#equipo` en `index.html`; el retrato está en `assets/img/pedro.png` |
-| Email de contacto | `pibardoslabs@gmail.com` — aparece en `index.html` (enlace, botón de copiar, `data-email` del formulario y pie) y en el mensaje de consola de `assets/js/main.js` |
-| Logo | `assets/img/logo.png` (círculo blanco con las dos caras). Si lo cambias, regenera también `favicon.png`, `apple-touch-icon.png` y `og-image.png` |
+| Colores y tipografías de marca | `assets/css/brand.css` |
+| Componentes, sombras y responsive | `assets/css/styles.css` |
+| Proyectos destacados | Tarjetas `<article class="project">` en `index.html` (actualmente Tripply y CircleRush) |
+| Fichas del equipo (retratos, bios, enlaces) | Tarjetas `<article class="team-card">` del bloque `#equipo` en `index.html`; los retratos son `assets/img/jose.png` y `assets/img/pedro.png` |
+| Email de contacto | `pibardoslabs@gmail.com` — aparece en `index.html` (enlace, botón de copiar, `data-email` del formulario y pie) y en el mensaje de consola de `assets/js/main.js`. El email personal de Pedro está pendiente de confirmar (hay un comentario en su tarjeta) |
+| Logo oficial y descargas | `assets/brand/` (1600, 1024, 512 y 192 px). El símbolo de la web es `assets/img/logo.png`; si lo cambias, regenera también `favicon.png`, `apple-touch-icon.png` y `og-image.png` |
+| Manual de marca y tokens | `marca.html`, `assets/brand/tokens.json` y `assets/css/brand.css` |
 | Imagen al compartir | Sustituye `assets/img/og-image.png` (ideal 1200 × 630) |
 | Textos de la 404 | `404.html` |
 
@@ -94,11 +127,11 @@ Si alguna vez falla el despliegue, revisa la pestaña **Actions** del repositori
 
 ## Créditos
 
-- Tipografías: [Bricolage Grotesque](https://fonts.google.com/specimen/Bricolage+Grotesque), [DM Sans](https://fonts.google.com/specimen/DM+Sans), [JetBrains Mono](https://fonts.google.com/specimen/JetBrains+Mono) y [Caveat](https://fonts.google.com/specimen/Caveat), autoalojadas en WOFF2 bajo SIL Open Font License (las licencias están en `assets/fonts/LICENSE-*.txt`).
-- Logo: ilustración de los dos pibardos (José Manuel y Pedro José), adaptada a círculo para la web, el favicon y las redes.
+- Tipografías: [Chakra Petch](https://fonts.google.com/specimen/Chakra+Petch), [DM Sans](https://fonts.google.com/specimen/DM+Sans), [JetBrains Mono](https://fonts.google.com/specimen/JetBrains+Mono) y [Caveat](https://fonts.google.com/specimen/Caveat), autoalojadas en WOFF2 bajo SIL Open Font License (las licencias están en `assets/fonts/LICENSE-*.txt`).
+- Logo: logotipo oficial de Pibardos Labs con las ilustraciones de los dos pibardos (José Manuel y Pedro José), en `assets/brand/`; símbolo, retratos y favicon derivados del mismo.
 - Ilustraciones, iconos y garabatos: SVG hechos a mano para este proyecto.
 - Hecho con HTML, CSS y demasiado café por **Pibardos Labs** (o sea, por José Manuel Luque y Pedro José Gracia Romera).
 
 ---
 
-© Pibardos Labs — Ninguna empresa fue registrada durante la elaboración de esta web.
+© Pibardos Labs — Solo dos amigos probando cosas.

@@ -218,7 +218,7 @@
         'Nombre: ' + nombre + '\n' +
         'Email: ' + email + '\n' +
         'Tipo de experimento: ' + tipo + '\n\n' +
-        'Enviado desde la web de Pibardos Labs (la empresa no empresa).';
+        'Enviado desde la web de Pibardos Labs (dos amigos, un laboratorio).';
 
       var mailto =
         'mailto:' +
@@ -241,10 +241,10 @@
   try {
     console.log(
       '%c👋 ¡Hola, curioso!',
-      'font-family: system-ui, sans-serif; font-size: 18px; font-weight: 800; color: #c8f25a;'
+      'font-family: system-ui, sans-serif; font-size: 18px; font-weight: 800; color: #e85d04;'
     );
     console.log(
-      '%cNo somos una empresa, pero nos gusta el código. Si tienes una idea rara, escríbenos: pibardoslabs@gmail.com',
+      '%cDos amigos probando cosas. Si tienes una idea rara, escríbenos: pibardoslabs@gmail.com',
       'font-family: system-ui, sans-serif; font-size: 12px; color: #f3efe4;'
     );
   } catch (err) {

@@ -6,20 +6,17 @@
   <title>404 — Esta página no está en el laboratorio | Pibardos Labs</title>
   <meta name="description" content="Página no encontrada en Pibardos Labs. Puede que nunca existiera o que la hayamos roto sin darnos cuenta.">
   <meta name="robots" content="noindex">
-  <meta name="theme-color" content="#0b0c10">
+  <meta name="theme-color" content="#e85d04">
   <link rel="icon" type="image/png" href="/PibardosLabsWebsite/assets/img/favicon.png">
   <link rel="stylesheet" href="/PibardosLabsWebsite/assets/css/fonts.css">
+  <link rel="stylesheet" href="/PibardosLabsWebsite/assets/css/brand.css">
   <style>
     :root {
-      --ink: #0b0c10;
-      --cream: #f3efe4;
-      --muted: #a9aeb8;
-      --lime: #c8f25a;
-      --coral: #ff6b45;
-      --font-display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
-      --font-body: "DM Sans", "Segoe UI", system-ui, sans-serif;
-      --font-mono: "JetBrains Mono", ui-monospace, Consolas, monospace;
-      --font-hand: "Caveat", "Segoe Print", "Comic Sans MS", cursive;
+      --ink: var(--brand-ink);
+      --cream: var(--brand-cream);
+      --muted: var(--brand-muted-dark);
+      --orange: var(--brand-orange);
+      --amber: var(--brand-amber);
     }
 
     *,
@@ -42,8 +39,8 @@
       overflow-x: clip;
       background-color: var(--ink);
       background-image:
-        radial-gradient(ellipse 55% 55% at 85% 15%, rgba(200, 242, 90, 0.14), transparent 65%),
-        radial-gradient(ellipse 50% 50% at 8% 90%, rgba(255, 107, 69, 0.13), transparent 70%),
+        radial-gradient(ellipse 55% 55% at 85% 15%, rgba(232, 93, 4, 0.16), transparent 65%),
+        radial-gradient(ellipse 50% 50% at 8% 90%, rgba(255, 209, 102, 0.1), transparent 70%),
         linear-gradient(rgba(243, 239, 228, 0.05) 1px, transparent 1px),
         linear-gradient(90deg, rgba(243, 239, 228, 0.05) 1px, transparent 1px);
       background-size: auto, auto, 64px 64px, 64px 64px;
@@ -60,26 +57,44 @@
     .brand {
       display: inline-flex;
       align-items: center;
-      gap: 0.55rem;
+      gap: 0.6rem;
       margin-bottom: clamp(1.5rem, 4vw, 2.5rem);
       color: var(--cream);
-      font-family: var(--font-display);
-      font-size: 1.35rem;
-      font-weight: 800;
-      letter-spacing: -0.035em;
-      line-height: 1;
       text-decoration: none;
     }
 
     .brand img {
       display: block;
-      width: 38px;
-      height: 38px;
-      border-radius: 50%;
+      width: 42px;
+      height: 42px;
     }
 
-    .lime {
-      color: var(--lime);
+    .brand__type {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .brand__rule {
+      display: block;
+      width: 100%;
+      height: 3px;
+      border-radius: 2px;
+      background: var(--orange);
+    }
+
+    .brand__word {
+      font-family: var(--font-brand);
+      font-size: 1.1rem;
+      font-weight: 700;
+      line-height: 0.9;
+      letter-spacing: 0.035em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    .orange {
+      color: var(--orange);
     }
 
     .code {
@@ -90,7 +105,7 @@
       font-weight: 800;
       line-height: 0.78;
       letter-spacing: -0.06em;
-      -webkit-text-stroke: 2px var(--lime);
+      -webkit-text-stroke: 2px var(--orange);
     }
 
     h1 {
@@ -135,15 +150,15 @@
     }
 
     .btn--primary {
-      background: var(--lime);
-      border-color: var(--lime);
+      background: var(--orange);
+      border-color: var(--orange);
       color: var(--ink);
     }
 
     .btn--primary:hover {
-      background: #d7ff70;
+      background: var(--brand-orange-bright);
       transform: translateY(-2px);
-      box-shadow: 0 14px 32px rgba(200, 242, 90, 0.22);
+      box-shadow: 0 14px 32px rgba(232, 93, 4, 0.28);
     }
 
     .btn--ghost {
@@ -152,14 +167,14 @@
     }
 
     .btn--ghost:hover {
-      border-color: var(--lime);
-      color: var(--lime);
+      border-color: var(--orange);
+      color: var(--orange);
       transform: translateY(-2px);
     }
 
     .note {
       margin-top: 2rem;
-      color: var(--lime);
+      color: var(--orange);
       font-family: var(--font-hand);
       font-size: 1.45rem;
       font-weight: 700;
@@ -168,7 +183,7 @@
     }
 
     a:focus-visible {
-      outline: 2px solid var(--lime);
+      outline: 2px solid var(--orange);
       outline-offset: 3px;
       border-radius: 8px;
     }
@@ -183,12 +198,15 @@
 <body>
   <main class="wrap">
     <a class="brand" href="/PibardosLabsWebsite/" aria-label="Pibardos Labs — volver al inicio">
-      <img src="/PibardosLabsWebsite/assets/img/logo.png" alt="" width="38" height="38">
-      <span>pibardos<span class="lime">labs</span></span>
+      <img src="/PibardosLabsWebsite/assets/img/logo.png" alt="" width="42" height="42">
+      <span class="brand__type">
+        <span class="brand__rule" aria-hidden="true"></span>
+        <span class="brand__word">PIBARDOS <span class="orange">LABS<span class="orange">.</span></span></span>
+      </span>
     </a>
 
     <p class="code" aria-hidden="true">404</p>
-    <h1>Esta página no está<br>en el <span class="lime">laboratorio</span>.</h1>
+    <h1>Esta página no está<br>en el <span class="orange">laboratorio</span>.</h1>
     <p class="text">O nunca existió, o la rompimos y todavía no nos hemos dado cuenta. Lo segundo es bastante probable. Tranqui: el resto de la web sigue en pie.</p>
 
     <div class="actions">

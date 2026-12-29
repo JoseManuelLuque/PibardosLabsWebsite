@@ -1,0 +1,58 @@
+/* ==========================================================================
+   Pibardos Labs — Identidad de marca
+   --------------------------------------------------------------------------
+   Nuestro color es el naranja. Esta hoja es la fuente de verdad de la paleta
+   y de las tipografías: si algún día cambia la marca, se toca aquí y el
+   resto de la web (styles.css y la página 404) lo hereda.
+
+   Marca
+   - Símbolo: las dos caras en blanco y negro sobre baldosa blanca.
+   - Logotipo: «PIBARDOS LABS.» en mayúsculas, con regla naranja encima y
+     el punto y «LABS.» en naranja.
+   - Color principal: naranja Pibardos #e85d04 (el del logotipo).
+
+   Paleta
+   - Naranja Pibardos: #e85d04 (marca, botones, titulares y acentos)
+   - Naranja claro:    #ff7a1a (hover y acentos secundarios)
+   - Naranja suave:    #ffc38a (fondos y detalles)
+   - Naranja profundo: #b8410a (texto naranja sobre papel, contraste AA)
+   - Ámbar:            #ffd166 (tercer tono cálido de la familia)
+   - Tinta:            #0b0c10 / Crema: #f3efe4 / Papel: #f2eee3
+
+   Tipografías (autoalojadas en assets/fonts y declaradas en fonts.css)
+   - Chakra Petch (700): logotipo, wordmark y titulares
+   - DM Sans: textos
+   - JetBrains Mono: etiquetas, datos y terminal
+   - Caveat: notas manuscritas
+   ========================================================================== */
+
+:root {
+  /* Naranja de marca y tonos de apoyo */
+  --brand-orange: #e85d04;
+  --brand-orange-bright: #ff7a1a;
+  --brand-orange-soft: #ffc38a;
+  --brand-orange-deep: #b8410a;
+  --brand-amber: #ffd166;
+
+  /* Neutros cálidos */
+  --brand-ink: #0b0c10;
+  --brand-ink-2: #0e1117;
+  --brand-surface: #141821;
+  --brand-surface-2: #1b202b;
+  --brand-cream: #f3efe4;
+  --brand-cream-dim: rgba(243, 239, 228, 0.76);
+  --brand-muted-dark: #a9aeb8;
+  --brand-paper: #f2eee3;
+  --brand-paper-2: #fbf8f0;
+  --brand-ink-text: #101114;
+  --brand-muted-ink: #4f5257;
+  --brand-line-dark: rgba(243, 239, 228, 0.12);
+  --brand-line-ink: rgba(16, 17, 20, 0.16);
+
+  /* Tipografía de marca */
+  --font-brand: "Chakra Petch", "Segoe UI", system-ui, sans-serif;
+  --font-display: "Chakra Petch", "Segoe UI", system-ui, sans-serif;
+  --font-body: "DM Sans", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "Cascadia Code", Consolas, monospace;
+  --font-hand: "Caveat", "Segoe Print", "Comic Sans MS", cursive;
+}
