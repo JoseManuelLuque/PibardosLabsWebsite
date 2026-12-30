@@ -1,6 +1,6 @@
 # Pibardos Labs — Dos amigos, un laboratorio y muchas ganas de probar
 
-**[josemanuelluque.github.io/PibardosLabsWebsite](https://josemanuelluque.github.io/PibardosLabsWebsite/)**
+**[pibardoslabs.github.io/PibardosLabsWebsite](https://pibardoslabs.github.io/PibardosLabsWebsite/)**
 
 Web oficial de **Pibardos Labs**: dos amigos a los que les gusta hacer cosas y probar hasta que salen. Webs, apps, IA y experimentos varios, sin oficina, sin corbatas y sin letra pequeña.
 
@@ -118,7 +118,7 @@ Casi todo el contenido está en `index.html`, comentado por secciones.
 | Imagen al compartir | Sustituye `assets/img/og-image.png` (ideal 1200 × 630) |
 | Textos de la 404 | `404.html` |
 
-> **Caché:** los HTML enlazan CSS, fuentes, JS e imágenes con `?v=20261229h` para saltar la caché del navegador. Si cambias alguno de esos archivos, sube esa versión en `index.html`, `marca.html` y `404.html`.
+> **Caché:** los HTML enlazan CSS, fuentes, JS e imágenes con `?v=20261229i` para saltar la caché del navegador. Si cambias alguno de esos archivos, sube esa versión en `index.html`, `marca.html` y `404.html`.
 
 > **Nota:** `404.html` usa rutas absolutas con el prefijo `/PibardosLabsWebsite/` porque GitHub Pages la sirve para cualquier URL inexistente del proyecto. Si algún día cambias el nombre del repositorio o pones un dominio propio, actualiza esas rutas (y las URLs canónicas/Open Graph de `index.html`, `robots.txt` y `sitemap.xml`).
 
@@ -126,7 +126,7 @@ Casi todo el contenido está en `index.html`, comentado por secciones.
 
 El repositorio ya incluye el flujo de trabajo `.github/workflows/deploy-pages.yml`. Cada `push` a `main` (o un lanzamiento manual desde la pestaña **Actions**) publica la web automáticamente en:
 
-**https://josemanuelluque.github.io/PibardosLabsWebsite/**
+**https://pibardoslabs.github.io/PibardosLabsWebsite/**
 
 Requisitos (ya configurados en este repositorio):
 

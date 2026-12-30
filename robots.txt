@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://josemanuelluque.github.io/PibardosLabsWebsite/sitemap.xml
+Sitemap: https://pibardoslabs.github.io/PibardosLabsWebsite/sitemap.xml
