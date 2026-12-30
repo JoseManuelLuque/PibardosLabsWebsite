@@ -10,9 +10,9 @@ Web oficial de **Pibardos Labs**: dos amigos a los que les gusta hacer cosas y p
 
 - **Identidad propia**: naranja Pibardos, tinta y crema, logotipo oficial «PIBARDOS LABS.» con regla naranja, tipografías autoalojadas (Chakra Petch, DM Sans, JetBrains Mono y Caveat) y **manual de marca** en `marca.html`.
 - **Hero** con terminal animada, sello giratorio con el logo del dúo, pegatina y cifras del laboratorio.
-- **Manifiesto** con los tres principios no negociables y la lista de «lo que sí / lo que no».
 - **Qué hacemos** en una cuadrícula tipo *bento*: webs, apps, IA y «¿tu idea aquí?».
 - **Proyectos** con portada ilustrada y enlaces a GitHub: **Tripply** y **CircleRush**.
+- **Manifiesto** con los tres principios no negociables y la lista de «lo que sí / lo que no».
 - **Equipo**: Chemi ([GitHub](https://github.com/JoseManuelLuque)) y Pedro José Gracia Romera ([GitHub](https://github.com/PedroJoseG1)), cada uno con su retrato ilustrado a partir del logo.
 - **Apóyanos**: sección `#apoyar` con el botón oficial de [Ko-fi](https://ko-fi.com/pibardoslabs), además del panel flotante de Ko-fi en la esquina.
 - **Contacto** con formulario que prepara un email (mailto) y botón para copiar la dirección.
@@ -118,7 +118,7 @@ Casi todo el contenido está en `index.html`, comentado por secciones.
 | Imagen al compartir | Sustituye `assets/img/og-image.png` (ideal 1200 × 630) |
 | Textos de la 404 | `404.html` |
 
-> **Caché:** los HTML enlazan CSS, fuentes, JS e imágenes con `?v=20261229g` para saltar la caché del navegador. Si cambias alguno de esos archivos, sube esa versión en `index.html`, `marca.html` y `404.html`.
+> **Caché:** los HTML enlazan CSS, fuentes, JS e imágenes con `?v=20261229h` para saltar la caché del navegador. Si cambias alguno de esos archivos, sube esa versión en `index.html`, `marca.html` y `404.html`.
 
 > **Nota:** `404.html` usa rutas absolutas con el prefijo `/PibardosLabsWebsite/` porque GitHub Pages la sirve para cualquier URL inexistente del proyecto. Si algún día cambias el nombre del repositorio o pones un dominio propio, actualiza esas rutas (y las URLs canónicas/Open Graph de `index.html`, `robots.txt` y `sitemap.xml`).
 
